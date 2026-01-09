@@ -1,0 +1,47 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: raw
+    tables:
+      - name: movies
+      - name: ratings
+      - name: links
+      - name: tags
+
+models:
+  - name: stg_movies
+    description: "Películas limpias"
+    columns:
+      - name: movie_id
+        tests:
+          - unique
+          - not_null
+      
+  - name: stg_ratings
+    description: "Ratings de usuarios"
+    columns:
+      - name: user_id
+        tests:
+          - not_null
+      - name: movie_id
+        tests:
+          - not_null
+          
+  - name: stg_links
+    description: "Enlaces a IMDb y TMDb"
+    columns:
+      - name: movie_id
+        tests:
+          - unique
+          - not_null
+          
+  - name: stg_tags
+    description: "Tags de usuarios"
+    columns:
+      - name: user_id
+        tests:
+          - not_null
+      - name: movie_id
+        tests:
+          - not_null

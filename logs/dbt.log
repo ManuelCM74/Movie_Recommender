@@ -1,0 +1,2128 @@
+[0m20:06:25.754293 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108f24830>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ab8bc50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ab8bb10>]}
+
+
+============================== 20:06:25.756650 | c26aa2e1-fb64-49b7-99f9-3c9580ffd2e1 ==============================
+[0m20:06:25.756650 [info ] [MainThread]: Running with dbt=1.11.2
+[0m20:06:25.756909 [debug] [MainThread]: running dbt with arguments {'target_path': 'None', 'send_anonymous_usage_stats': 'True', 'no_print': 'None', 'empty': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'profiles_dir': '/Users/manuelcabreramoreno/.dbt', 'write_json': 'True', 'log_path': 'logs', 'warn_error': 'None', 'log_cache_events': 'False', 'static_parser': 'True', 'use_colors': 'True', 'log_format': 'default', 'fail_fast': 'False', 'partial_parse': 'True', 'debug': 'False', 'printer_width': '80', 'invocation_command': 'dbt debug', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'cache_selected_only': 'False', 'introspect': 'True', 'quiet': 'False', 'version_check': 'True'}
+[0m20:06:25.764247 [info ] [MainThread]: dbt version: 1.11.2
+[0m20:06:25.764423 [info ] [MainThread]: python version: 3.13.5
+[0m20:06:25.764536 [info ] [MainThread]: python path: /Users/manuelcabreramoreno/Desktop/Recomendation_system/venv/bin/python
+[0m20:06:25.764635 [info ] [MainThread]: os info: macOS-15.2-arm64-arm-64bit-Mach-O
+[0m20:06:25.766494 [info ] [MainThread]: Error importing adapter: No module named 'dbt.adapters.snowflake'
+[0m20:06:25.766685 [info ] [MainThread]: Using profiles dir at /Users/manuelcabreramoreno/.dbt
+[0m20:06:25.766789 [info ] [MainThread]: Using profiles.yml file at /Users/manuelcabreramoreno/.dbt/profiles.yml
+[0m20:06:25.766886 [info ] [MainThread]: Using dbt_project.yml file at /Users/manuelcabreramoreno/Desktop/Recomendation_system/dbt_project.yml
+[0m20:06:25.766984 [info ] [MainThread]: Configuration:
+[0m20:06:25.767079 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m20:06:25.767168 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m20:06:25.767257 [info ] [MainThread]: Required dependencies:
+[0m20:06:25.767374 [debug] [MainThread]: Executing "git --help"
+[0m20:06:25.773752 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m20:06:25.774133 [debug] [MainThread]: STDERR: "b''"
+[0m20:06:25.774269 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m20:06:25.774393 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m20:06:25.774565 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m20:06:25.774666 [info ] [MainThread]: Could not load dbt_project.yml
+Profile loading failed for the following reason:
+Runtime Error
+  Credentials in profile "nubita_dbt_practicas", target "dev" invalid: Runtime Error
+    Could not find adapter type snowflake!
+
+
+[0m20:06:25.774767 [info ] [MainThread]: Project loading failed for the following reason:
+ project path </Users/manuelcabreramoreno/Desktop/Recomendation_system/dbt_project.yml> not found
+
+[0m20:06:25.786453 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.059578333, "process_in_blocks": "0", "process_kernel_time": 0.100504, "process_mem_max_rss": "110739456", "process_out_blocks": "0", "process_user_time": 0.524336}
+[0m20:06:25.786816 [debug] [MainThread]: Command `dbt debug` failed at 20:06:25.786759 after 0.06 seconds
+[0m20:06:25.787036 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10acd0c30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ac7d910>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ac57680>]}
+[0m20:06:25.787232 [debug] [MainThread]: Flushing usage events
+[0m20:06:26.318966 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m20:09:35.417586 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x103d80830>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x104be7c50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x104be7b10>]}
+
+
+============================== 20:09:35.420010 | a96c1a5e-4016-437f-ad5e-354ec47b5e9e ==============================
+[0m20:09:35.420010 [info ] [MainThread]: Running with dbt=1.11.2
+[0m20:09:35.420263 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'printer_width': '80', 'partial_parse': 'True', 'introspect': 'True', 'debug': 'False', 'log_format': 'default', 'target_path': 'None', 'log_path': 'logs', 'use_experimental_parser': 'False', 'cache_selected_only': 'False', 'use_colors': 'True', 'fail_fast': 'False', 'log_cache_events': 'False', 'warn_error': 'None', 'empty': 'None', 'profiles_dir': '/Users/manuelcabreramoreno/.dbt', 'quiet': 'False', 'write_json': 'True', 'invocation_command': 'dbt debug', 'no_print': 'None', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'indirect_selection': 'eager'}
+[0m20:09:35.426860 [info ] [MainThread]: dbt version: 1.11.2
+[0m20:09:35.427010 [info ] [MainThread]: python version: 3.13.5
+[0m20:09:35.427122 [info ] [MainThread]: python path: /Users/manuelcabreramoreno/Desktop/Recomendation_system/venv/bin/python
+[0m20:09:35.427222 [info ] [MainThread]: os info: macOS-15.2-arm64-arm-64bit-Mach-O
+[0m20:09:35.494827 [info ] [MainThread]: Using profiles dir at /Users/manuelcabreramoreno/.dbt
+[0m20:09:35.495043 [info ] [MainThread]: Using profiles.yml file at /Users/manuelcabreramoreno/.dbt/profiles.yml
+[0m20:09:35.495162 [info ] [MainThread]: Using dbt_project.yml file at /Users/manuelcabreramoreno/Desktop/Recomendation_system/dbt_project.yml
+[0m20:09:35.495281 [info ] [MainThread]: Configuration:
+[0m20:09:35.495382 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m20:09:35.495481 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m20:09:35.495571 [info ] [MainThread]: Required dependencies:
+[0m20:09:35.495697 [debug] [MainThread]: Executing "git --help"
+[0m20:09:35.501471 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m20:09:35.501896 [debug] [MainThread]: STDERR: "b''"
+[0m20:09:35.502062 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m20:09:35.502297 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m20:09:35.502517 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m20:09:35.502638 [info ] [MainThread]: Could not load dbt_project.yml
+Profile loading failed for the following reason:
+Runtime Error
+  Credentials in profile "recomendador", target "dev" invalid: 123456 is not of type 'string'
+
+
+[0m20:09:35.502789 [info ] [MainThread]: Project loading failed for the following reason:
+ project path </Users/manuelcabreramoreno/Desktop/Recomendation_system/dbt_project.yml> not found
+
+[0m20:09:35.504353 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.11433013, "process_in_blocks": "0", "process_kernel_time": 0.101196, "process_mem_max_rss": "112328704", "process_out_blocks": "0", "process_user_time": 0.459064}
+[0m20:09:35.504680 [debug] [MainThread]: Command `dbt debug` failed at 20:09:35.504628 after 0.11 seconds
+[0m20:09:35.504889 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x104d2e2c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1053457f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x104cb0c00>]}
+[0m20:09:35.505060 [debug] [MainThread]: Flushing usage events
+[0m20:09:36.073729 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m20:11:40.535866 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x112d24830>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11488bc50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11488bb10>]}
+
+
+============================== 20:11:40.537533 | dfaf6ca4-41c5-4abb-86bf-d1f8917fd1dc ==============================
+[0m20:11:40.537533 [info ] [MainThread]: Running with dbt=1.11.2
+[0m20:11:40.537787 [debug] [MainThread]: running dbt with arguments {'use_experimental_parser': 'False', 'quiet': 'False', 'send_anonymous_usage_stats': 'True', 'warn_error': 'None', 'indirect_selection': 'eager', 'static_parser': 'True', 'use_colors': 'True', 'debug': 'False', 'target_path': 'None', 'introspect': 'True', 'invocation_command': 'dbt debug', 'write_json': 'True', 'profiles_dir': '/Users/manuelcabreramoreno/.dbt', 'empty': 'None', 'fail_fast': 'False', 'no_print': 'None', 'log_path': '/Users/manuelcabreramoreno/Desktop/Recomendation_system/logs', 'version_check': 'True', 'log_format': 'default', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'cache_selected_only': 'False', 'partial_parse': 'True', 'printer_width': '80', 'log_cache_events': 'False'}
+[0m20:11:40.541328 [info ] [MainThread]: dbt version: 1.11.2
+[0m20:11:40.541474 [info ] [MainThread]: python version: 3.13.5
+[0m20:11:40.541584 [info ] [MainThread]: python path: /Users/manuelcabreramoreno/Desktop/Recomendation_system/venv/bin/python
+[0m20:11:40.541682 [info ] [MainThread]: os info: macOS-15.2-arm64-arm-64bit-Mach-O
+[0m20:11:40.558958 [info ] [MainThread]: Using profiles dir at /Users/manuelcabreramoreno/.dbt
+[0m20:11:40.559168 [info ] [MainThread]: Using profiles.yml file at /Users/manuelcabreramoreno/.dbt/profiles.yml
+[0m20:11:40.559297 [info ] [MainThread]: Using dbt_project.yml file at /Users/manuelcabreramoreno/Desktop/Recomendation_system/dbt_project.yml
+[0m20:11:40.592197 [info ] [MainThread]: Configuration:
+[0m20:11:40.592445 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m20:11:40.592576 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m20:11:40.592681 [info ] [MainThread]: Required dependencies:
+[0m20:11:40.592836 [debug] [MainThread]: Executing "git --help"
+[0m20:11:40.597843 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m20:11:40.598183 [debug] [MainThread]: STDERR: "b''"
+[0m20:11:40.598306 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m20:11:40.598433 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m20:11:40.598650 [info ] [MainThread]: [31m1 check failed:[0m
+[0m20:11:40.598855 [info ] [MainThread]: Profile loading failed for the following reason:
+Runtime Error
+  Credentials in profile "recomendador", target "dev" invalid: 123456 is not of type 'string'
+
+
+[0m20:11:40.599667 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.088276125, "process_in_blocks": "0", "process_kernel_time": 0.080051, "process_mem_max_rss": "116801536", "process_out_blocks": "0", "process_user_time": 0.502926}
+[0m20:11:40.599915 [debug] [MainThread]: Command `dbt debug` failed at 20:11:40.599868 after 0.09 seconds
+[0m20:11:40.600221 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x112e46650>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1122ec290>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x114957df0>]}
+[0m20:11:40.600410 [debug] [MainThread]: Flushing usage events
+[0m20:11:41.217332 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m20:12:49.986646 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x110f24830>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11308bc50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11308bb10>]}
+
+
+============================== 20:12:49.988285 | 1549328c-b07c-4cea-9acc-5e45d4f012a9 ==============================
+[0m20:12:49.988285 [info ] [MainThread]: Running with dbt=1.11.2
+[0m20:12:49.988541 [debug] [MainThread]: running dbt with arguments {'profiles_dir': '/Users/manuelcabreramoreno/.dbt', 'target_path': 'None', 'log_format': 'default', 'cache_selected_only': 'False', 'no_print': 'None', 'log_cache_events': 'False', 'indirect_selection': 'eager', 'quiet': 'False', 'static_parser': 'True', 'use_experimental_parser': 'False', 'printer_width': '80', 'debug': 'False', 'warn_error': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'invocation_command': 'dbt debug', 'version_check': 'True', 'introspect': 'True', 'use_colors': 'True', 'fail_fast': 'False', 'send_anonymous_usage_stats': 'True', 'log_path': '/Users/manuelcabreramoreno/Desktop/Recomendation_system/logs', 'partial_parse': 'True', 'empty': 'None', 'write_json': 'True'}
+[0m20:12:49.992154 [info ] [MainThread]: dbt version: 1.11.2
+[0m20:12:49.992300 [info ] [MainThread]: python version: 3.13.5
+[0m20:12:49.992411 [info ] [MainThread]: python path: /Users/manuelcabreramoreno/Desktop/Recomendation_system/venv/bin/python
+[0m20:12:49.992510 [info ] [MainThread]: os info: macOS-15.2-arm64-arm-64bit-Mach-O
+[0m20:12:50.010738 [info ] [MainThread]: Using profiles dir at /Users/manuelcabreramoreno/.dbt
+[0m20:12:50.010958 [info ] [MainThread]: Using profiles.yml file at /Users/manuelcabreramoreno/.dbt/profiles.yml
+[0m20:12:50.011085 [info ] [MainThread]: Using dbt_project.yml file at /Users/manuelcabreramoreno/Desktop/Recomendation_system/dbt_project.yml
+[0m20:12:50.012113 [info ] [MainThread]: adapter type: postgres
+[0m20:12:50.012227 [info ] [MainThread]: adapter version: 1.10.0
+[0m20:12:50.045138 [info ] [MainThread]: Configuration:
+[0m20:12:50.045354 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m20:12:50.045480 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m20:12:50.045583 [info ] [MainThread]: Required dependencies:
+[0m20:12:50.045741 [debug] [MainThread]: Executing "git --help"
+[0m20:12:50.050774 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m20:12:50.051099 [debug] [MainThread]: STDERR: "b''"
+[0m20:12:50.051224 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m20:12:50.051353 [info ] [MainThread]: Connection:
+[0m20:12:50.051483 [info ] [MainThread]:   host: localhost
+[0m20:12:50.051651 [info ] [MainThread]:   port: 5434
+[0m20:12:50.051804 [info ] [MainThread]:   user: postgres
+[0m20:12:50.051919 [info ] [MainThread]:   database: Recomendador
+[0m20:12:50.052031 [info ] [MainThread]:   schema: public
+[0m20:12:50.052145 [info ] [MainThread]:   connect_timeout: 10
+[0m20:12:50.052249 [info ] [MainThread]:   role: None
+[0m20:12:50.052350 [info ] [MainThread]:   search_path: None
+[0m20:12:50.052446 [info ] [MainThread]:   keepalives_idle: 0
+[0m20:12:50.052549 [info ] [MainThread]:   sslmode: None
+[0m20:12:50.052657 [info ] [MainThread]:   sslcert: None
+[0m20:12:50.052754 [info ] [MainThread]:   sslkey: None
+[0m20:12:50.052850 [info ] [MainThread]:   sslrootcert: None
+[0m20:12:50.053029 [info ] [MainThread]:   application_name: dbt
+[0m20:12:50.053154 [info ] [MainThread]:   retries: 1
+[0m20:12:50.053456 [info ] [MainThread]: Registered adapter: postgres=1.10.0
+[0m20:12:50.098085 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m20:12:50.122862 [debug] [MainThread]: Using postgres connection "debug"
+[0m20:12:50.123048 [debug] [MainThread]: On debug: select 1 as id
+[0m20:12:50.123161 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m20:12:50.146199 [debug] [MainThread]: SQL status: SELECT 1 in 0.023 seconds
+[0m20:12:50.146590 [debug] [MainThread]: On debug: Close
+[0m20:12:50.146738 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m20:12:50.146871 [info ] [MainThread]: [32mAll checks passed![0m
+[0m20:12:50.147496 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": true, "command_wall_clock_time": 0.18597992, "process_in_blocks": "0", "process_kernel_time": 0.108836, "process_mem_max_rss": "126976000", "process_out_blocks": "0", "process_user_time": 0.511558}
+[0m20:12:50.147673 [debug] [MainThread]: Command `dbt debug` succeeded at 20:12:50.147639 after 0.19 seconds
+[0m20:12:50.147787 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m20:12:50.147913 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x114d48640>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x113e739b0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x113157020>]}
+[0m20:12:50.148068 [debug] [MainThread]: Flushing usage events
+[0m20:12:50.667337 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m20:13:15.068828 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1073e4830>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x110f8bc50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x110f8bb10>]}
+
+
+============================== 20:13:15.070568 | d0652474-f21b-408a-b6e1-e72b9656cbee ==============================
+[0m20:13:15.070568 [info ] [MainThread]: Running with dbt=1.11.2
+[0m20:13:15.070826 [debug] [MainThread]: running dbt with arguments {'fail_fast': 'False', 'profiles_dir': '/Users/manuelcabreramoreno/.dbt', 'log_cache_events': 'False', 'cache_selected_only': 'False', 'invocation_command': 'dbt run --models staging', 'target_path': 'None', 'use_colors': 'True', 'use_experimental_parser': 'False', 'debug': 'False', 'log_format': 'default', 'no_print': 'None', 'warn_error': 'None', 'partial_parse': 'True', 'log_path': '/Users/manuelcabreramoreno/Desktop/Recomendation_system/logs', 'printer_width': '80', 'send_anonymous_usage_stats': 'True', 'static_parser': 'True', 'version_check': 'True', 'introspect': 'True', 'write_json': 'True', 'empty': 'False', 'quiet': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'indirect_selection': 'eager'}
+[0m20:13:15.071010 [warn ] [MainThread]: [[33mWARNING[0m]: Deprecated functionality
+Usage of `--models`, `--model`, and `-m` is deprecated in favor of `--select` or
+`-s`.
+[0m20:13:15.071149 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecation', 'label': 'd0652474-f21b-408a-b6e1-e72b9656cbee', 'property_': 'warn', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x110fd1cd0>]}
+[0m20:13:15.126420 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'd0652474-f21b-408a-b6e1-e72b9656cbee', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x111055370>]}
+[0m20:13:15.144791 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'd0652474-f21b-408a-b6e1-e72b9656cbee', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11102de50>]}
+[0m20:13:15.145104 [info ] [MainThread]: Registered adapter: postgres=1.10.0
+[0m20:13:15.176528 [debug] [MainThread]: checksum: 3d40d8bbe1bef07db1c24822f2dbfff8bc07f2a48ed4fe2658a40653aec0b54b, vars: {}, profile: , target: , version: 1.11.2
+[0m20:13:15.176878 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m20:13:15.177028 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': 'd0652474-f21b-408a-b6e1-e72b9656cbee', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x111788410>]}
+[0m20:13:15.586259 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 2 unused configuration paths:
+- models.recomendador_movies.intermediate
+- models.recomendador_movies.marts
+[0m20:13:15.589443 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'd0652474-f21b-408a-b6e1-e72b9656cbee', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x113798050>]}
+[0m20:13:15.618616 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/manuelcabreramoreno/Desktop/Recomendation_system/target/manifest.json
+[0m20:13:15.619645 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/manuelcabreramoreno/Desktop/Recomendation_system/target/semantic_manifest.json
+[0m20:13:15.625943 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'd0652474-f21b-408a-b6e1-e72b9656cbee', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1135075f0>]}
+[0m20:13:15.626131 [info ] [MainThread]: Found 4 models, 8 data tests, 4 sources, 463 macros
+[0m20:13:15.626266 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'd0652474-f21b-408a-b6e1-e72b9656cbee', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1140271d0>]}
+[0m20:13:15.626957 [info ] [MainThread]: 
+[0m20:13:15.627101 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m20:13:15.627211 [info ] [MainThread]: 
+[0m20:13:15.627398 [debug] [MainThread]: Acquiring new postgres connection 'master'
+[0m20:13:15.628757 [debug] [ThreadPool]: Acquiring new postgres connection 'list_Recomendador'
+[0m20:13:15.647458 [debug] [ThreadPool]: Using postgres connection "list_Recomendador"
+[0m20:13:15.647651 [debug] [ThreadPool]: On list_Recomendador: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "connection_name": "list_Recomendador"} */
+
+    select distinct nspname from pg_namespace
+  
+[0m20:13:15.647756 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m20:13:15.665449 [debug] [ThreadPool]: SQL status: SELECT 5 in 0.018 seconds
+[0m20:13:15.665937 [debug] [ThreadPool]: On list_Recomendador: Close
+[0m20:13:15.666191 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_Recomendador, now create_Recomendador_public_staging)
+[0m20:13:15.666345 [debug] [ThreadPool]: Creating schema "database: "Recomendador"
+schema: "public_staging"
+"
+[0m20:13:15.668038 [debug] [ThreadPool]: Using postgres connection "create_Recomendador_public_staging"
+[0m20:13:15.668152 [debug] [ThreadPool]: On create_Recomendador_public_staging: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "connection_name": "create_Recomendador_public_staging"} */
+create schema if not exists "public_staging"
+[0m20:13:15.668254 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m20:13:15.678092 [debug] [ThreadPool]: SQL status: CREATE SCHEMA in 0.010 seconds
+[0m20:13:15.678411 [debug] [ThreadPool]: On create_Recomendador_public_staging: COMMIT
+[0m20:13:15.678517 [debug] [ThreadPool]: Using postgres connection "create_Recomendador_public_staging"
+[0m20:13:15.678606 [debug] [ThreadPool]: On create_Recomendador_public_staging: COMMIT
+[0m20:13:15.679396 [debug] [ThreadPool]: SQL status: COMMIT in 0.001 seconds
+[0m20:13:15.679497 [debug] [ThreadPool]: On create_Recomendador_public_staging: Close
+[0m20:13:15.679975 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly create_Recomendador_public_staging, now list_Recomendador_public_staging)
+[0m20:13:15.681801 [debug] [ThreadPool]: Using postgres connection "list_Recomendador_public_staging"
+[0m20:13:15.681919 [debug] [ThreadPool]: On list_Recomendador_public_staging: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "connection_name": "list_Recomendador_public_staging"} */
+select
+      'Recomendador' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'public_staging'
+    union all
+    select
+      'Recomendador' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'public_staging'
+    union all
+    select
+      'Recomendador' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'public_staging'
+  
+[0m20:13:15.682023 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m20:13:15.700413 [debug] [ThreadPool]: SQL status: SELECT 0 in 0.018 seconds
+[0m20:13:15.700880 [debug] [ThreadPool]: On list_Recomendador_public_staging: ROLLBACK
+[0m20:13:15.701122 [debug] [ThreadPool]: On list_Recomendador_public_staging: Close
+[0m20:13:15.702771 [debug] [MainThread]: Using postgres connection "master"
+[0m20:13:15.702928 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "connection_name": "master"} */
+select distinct
+        dependent_namespace.nspname as dependent_schema,
+        dependent_class.relname as dependent_name,
+        referenced_namespace.nspname as referenced_schema,
+        referenced_class.relname as referenced_name
+
+    -- Query for views: views are entries in pg_class with an entry in pg_rewrite, but we avoid
+    -- a seq scan on pg_rewrite by leveraging the fact there is an "internal" row in pg_depend for
+    -- the view...
+    from pg_class as dependent_class
+    join pg_namespace as dependent_namespace on dependent_namespace.oid = dependent_class.relnamespace
+    join pg_depend as dependent_depend on dependent_depend.refobjid = dependent_class.oid
+        and dependent_depend.classid = 'pg_rewrite'::regclass
+        and dependent_depend.refclassid = 'pg_class'::regclass
+        and dependent_depend.deptype = 'i'
+
+    -- ... and via pg_depend (that has a row per column, hence the need for "distinct" above, and
+    -- making sure to exclude the internal row to avoid a view appearing to depend on itself)...
+    join pg_depend as joining_depend on joining_depend.objid = dependent_depend.objid
+        and joining_depend.classid = 'pg_rewrite'::regclass
+        and joining_depend.refclassid = 'pg_class'::regclass
+        and joining_depend.refobjid != dependent_depend.refobjid
+
+    -- ... we can find the tables they query from in pg_class, but excluding system tables. Note we
+    -- don't need need to exclude _dependent_ system tables, because they only query from other
+    -- system tables, and so are automatically excluded by excluding _referenced_ system tables
+    join pg_class as referenced_class on referenced_class.oid = joining_depend.refobjid
+    join pg_namespace as referenced_namespace on referenced_namespace.oid = referenced_class.relnamespace
+        and referenced_namespace.nspname != 'information_schema'
+        and referenced_namespace.nspname not like 'pg\_%'
+
+    order by
+        dependent_schema, dependent_name, referenced_schema, referenced_name;
+[0m20:13:15.703068 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m20:13:15.717525 [debug] [MainThread]: SQL status: SELECT 0 in 0.014 seconds
+[0m20:13:15.718004 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'd0652474-f21b-408a-b6e1-e72b9656cbee', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11424bc20>]}
+[0m20:13:15.718187 [debug] [MainThread]: On master: ROLLBACK
+[0m20:13:15.718416 [debug] [MainThread]: On master: COMMIT
+[0m20:13:15.718524 [debug] [MainThread]: Using postgres connection "master"
+[0m20:13:15.718632 [debug] [MainThread]: On master: COMMIT
+[0m20:13:15.718912 [debug] [MainThread]: SQL status: COMMIT in 0.000 seconds
+[0m20:13:15.719018 [debug] [MainThread]: On master: Close
+[0m20:13:15.720616 [debug] [Thread-4 (]: Began running node model.recomendador_movies.stg_tags
+[0m20:13:15.720817 [debug] [Thread-2 (]: Began running node model.recomendador_movies.stg_movies
+[0m20:13:15.720952 [debug] [Thread-3 (]: Began running node model.recomendador_movies.stg_ratings
+[0m20:13:15.721071 [debug] [Thread-1 (]: Began running node model.recomendador_movies.stg_links
+[0m20:13:15.721244 [info ] [Thread-4 (]: 4 of 4 START sql view model public_staging.stg_tags ............................ [RUN]
+[0m20:13:15.721430 [info ] [Thread-2 (]: 2 of 4 START sql view model public_staging.stg_movies .......................... [RUN]
+[0m20:13:15.721591 [info ] [Thread-3 (]: 3 of 4 START sql view model public_staging.stg_ratings ......................... [RUN]
+[0m20:13:15.721774 [info ] [Thread-1 (]: 1 of 4 START sql view model public_staging.stg_links ........................... [RUN]
+[0m20:13:15.721980 [debug] [Thread-4 (]: Acquiring new postgres connection 'model.recomendador_movies.stg_tags'
+[0m20:13:15.722150 [debug] [Thread-2 (]: Acquiring new postgres connection 'model.recomendador_movies.stg_movies'
+[0m20:13:15.722310 [debug] [Thread-3 (]: Acquiring new postgres connection 'model.recomendador_movies.stg_ratings'
+[0m20:13:15.722439 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_Recomendador_public_staging, now model.recomendador_movies.stg_links)
+[0m20:13:15.722566 [debug] [Thread-4 (]: Began compiling node model.recomendador_movies.stg_tags
+[0m20:13:15.722684 [debug] [Thread-2 (]: Began compiling node model.recomendador_movies.stg_movies
+[0m20:13:15.722801 [debug] [Thread-3 (]: Began compiling node model.recomendador_movies.stg_ratings
+[0m20:13:15.722922 [debug] [Thread-1 (]: Began compiling node model.recomendador_movies.stg_links
+[0m20:13:15.725503 [debug] [Thread-4 (]: Writing injected SQL for node "model.recomendador_movies.stg_tags"
+[0m20:13:15.726463 [debug] [Thread-2 (]: Writing injected SQL for node "model.recomendador_movies.stg_movies"
+[0m20:13:15.727191 [debug] [Thread-3 (]: Writing injected SQL for node "model.recomendador_movies.stg_ratings"
+[0m20:13:15.727927 [debug] [Thread-1 (]: Writing injected SQL for node "model.recomendador_movies.stg_links"
+[0m20:13:15.728584 [debug] [Thread-4 (]: Began executing node model.recomendador_movies.stg_tags
+[0m20:13:15.734248 [debug] [Thread-3 (]: Began executing node model.recomendador_movies.stg_ratings
+[0m20:13:15.734453 [debug] [Thread-1 (]: Began executing node model.recomendador_movies.stg_links
+[0m20:13:15.741855 [debug] [Thread-4 (]: Writing runtime sql for node "model.recomendador_movies.stg_tags"
+[0m20:13:15.742010 [debug] [Thread-2 (]: Began executing node model.recomendador_movies.stg_movies
+[0m20:13:15.743193 [debug] [Thread-3 (]: Writing runtime sql for node "model.recomendador_movies.stg_ratings"
+[0m20:13:15.744161 [debug] [Thread-1 (]: Writing runtime sql for node "model.recomendador_movies.stg_links"
+[0m20:13:15.745276 [debug] [Thread-2 (]: Writing runtime sql for node "model.recomendador_movies.stg_movies"
+[0m20:13:15.745870 [debug] [Thread-4 (]: Using postgres connection "model.recomendador_movies.stg_tags"
+[0m20:13:15.746025 [debug] [Thread-3 (]: Using postgres connection "model.recomendador_movies.stg_ratings"
+[0m20:13:15.746142 [debug] [Thread-1 (]: Using postgres connection "model.recomendador_movies.stg_links"
+[0m20:13:15.746266 [debug] [Thread-4 (]: On model.recomendador_movies.stg_tags: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "node_id": "model.recomendador_movies.stg_tags"} */
+
+  create view "Recomendador"."public_staging"."stg_tags__dbt_tmp"
+    
+    
+  as (
+    with source as (
+    select * from "Recomendador"."raw"."tags"
+),
+
+cleaned as (
+    select
+        userid as user_id,
+        movieid as movie_id,
+        tag,
+        timestamp as tag_timestamp
+    from source
+    where userid is not null
+      and movieid is not null
+)
+
+select * from cleaned
+  );
+[0m20:13:15.746383 [debug] [Thread-2 (]: Using postgres connection "model.recomendador_movies.stg_movies"
+[0m20:13:15.746493 [debug] [Thread-3 (]: On model.recomendador_movies.stg_ratings: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "node_id": "model.recomendador_movies.stg_ratings"} */
+
+  create view "Recomendador"."public_staging"."stg_ratings__dbt_tmp"
+    
+    
+  as (
+    with source as (
+    select * from "Recomendador"."raw"."ratings"
+),
+
+cleaned as (
+    select
+        userid as user_id,
+        movieid as movie_id,
+        rating,
+        timestamp as rating_timestamp
+    from source
+    where userid is not null
+      and movieid is not null
+)
+
+select * from cleaned
+  );
+[0m20:13:15.746607 [debug] [Thread-1 (]: On model.recomendador_movies.stg_links: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "node_id": "model.recomendador_movies.stg_links"} */
+
+  create view "Recomendador"."public_staging"."stg_links__dbt_tmp"
+    
+    
+  as (
+    with source as (
+    select * from "Recomendador"."raw"."links"
+),
+
+cleaned as (
+    select
+        movieid as movie_id,
+        imdbid as imdb_id,
+        tmdbid as tmdb_id
+    from source
+    where movieid is not null
+)
+
+select * from cleaned
+  );
+[0m20:13:15.746714 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m20:13:15.746824 [debug] [Thread-2 (]: On model.recomendador_movies.stg_movies: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "node_id": "model.recomendador_movies.stg_movies"} */
+
+  create view "Recomendador"."public_staging"."stg_movies__dbt_tmp"
+    
+    
+  as (
+    with source as (
+    select * from "Recomendador"."raw"."movies"
+),
+
+cleaned as (
+    select
+        movieid as movie_id,
+        title,
+        genres
+    from source
+    where movieid is not null
+)
+
+select * from cleaned
+  );
+[0m20:13:15.746927 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m20:13:15.747026 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m20:13:15.747187 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m20:13:15.762385 [debug] [Thread-2 (]: Postgres adapter: Postgres error: column "movieid" does not exist
+LINE 13:         movieid as movie_id,
+                 ^
+HINT:  Perhaps you meant to reference the column "source.movieId".
+
+[0m20:13:15.762527 [debug] [Thread-2 (]: On model.recomendador_movies.stg_movies: ROLLBACK
+[0m20:13:15.763120 [debug] [Thread-4 (]: Postgres adapter: Postgres error: column "userid" does not exist
+LINE 13:         userid as user_id,
+                 ^
+HINT:  Perhaps you meant to reference the column "source.userId".
+
+[0m20:13:15.763240 [debug] [Thread-4 (]: On model.recomendador_movies.stg_tags: ROLLBACK
+[0m20:13:15.763389 [debug] [Thread-2 (]: On model.recomendador_movies.stg_movies: Close
+[0m20:13:15.763542 [debug] [Thread-3 (]: Postgres adapter: Postgres error: column "userid" does not exist
+LINE 13:         userid as user_id,
+                 ^
+HINT:  Perhaps you meant to reference the column "source.userId".
+
+[0m20:13:15.763747 [debug] [Thread-4 (]: On model.recomendador_movies.stg_tags: Close
+[0m20:13:15.763869 [debug] [Thread-1 (]: Postgres adapter: Postgres error: column "movieid" does not exist
+LINE 13:         movieid as movie_id,
+                 ^
+HINT:  Perhaps you meant to reference the column "source.movieId".
+
+[0m20:13:15.764350 [debug] [Thread-3 (]: On model.recomendador_movies.stg_ratings: ROLLBACK
+[0m20:13:15.764830 [debug] [Thread-1 (]: On model.recomendador_movies.stg_links: ROLLBACK
+[0m20:13:15.765925 [debug] [Thread-3 (]: On model.recomendador_movies.stg_ratings: Close
+[0m20:13:15.766127 [debug] [Thread-1 (]: On model.recomendador_movies.stg_links: Close
+[0m20:13:15.771725 [debug] [Thread-4 (]: Database Error in model stg_tags (models/staging/stg_tags.sql)
+  column "userid" does not exist
+  LINE 13:         userid as user_id,
+                   ^
+  HINT:  Perhaps you meant to reference the column "source.userId".
+  compiled code at target/run/recomendador_movies/models/staging/stg_tags.sql
+[0m20:13:15.772612 [debug] [Thread-2 (]: Database Error in model stg_movies (models/staging/stg_movies.sql)
+  column "movieid" does not exist
+  LINE 13:         movieid as movie_id,
+                   ^
+  HINT:  Perhaps you meant to reference the column "source.movieId".
+  compiled code at target/run/recomendador_movies/models/staging/stg_movies.sql
+[0m20:13:15.773151 [debug] [Thread-1 (]: Database Error in model stg_links (models/staging/stg_links.sql)
+  column "movieid" does not exist
+  LINE 13:         movieid as movie_id,
+                   ^
+  HINT:  Perhaps you meant to reference the column "source.movieId".
+  compiled code at target/run/recomendador_movies/models/staging/stg_links.sql
+[0m20:13:15.774013 [debug] [Thread-3 (]: Database Error in model stg_ratings (models/staging/stg_ratings.sql)
+  column "userid" does not exist
+  LINE 13:         userid as user_id,
+                   ^
+  HINT:  Perhaps you meant to reference the column "source.userId".
+  compiled code at target/run/recomendador_movies/models/staging/stg_ratings.sql
+[0m20:13:15.774773 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'd0652474-f21b-408a-b6e1-e72b9656cbee', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11473bcf0>]}
+[0m20:13:15.774905 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'd0652474-f21b-408a-b6e1-e72b9656cbee', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11473d760>]}
+[0m20:13:15.775024 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'd0652474-f21b-408a-b6e1-e72b9656cbee', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1147bb4d0>]}
+[0m20:13:15.775177 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'd0652474-f21b-408a-b6e1-e72b9656cbee', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1146e1470>]}
+[0m20:13:15.775386 [error] [Thread-4 (]: 4 of 4 ERROR creating sql view model public_staging.stg_tags ................... [[31mERROR[0m in 0.05s]
+[0m20:13:15.775587 [error] [Thread-2 (]: 2 of 4 ERROR creating sql view model public_staging.stg_movies ................. [[31mERROR[0m in 0.05s]
+[0m20:13:15.776191 [debug] [Thread-4 (]: Finished running node model.recomendador_movies.stg_tags
+[0m20:13:15.775784 [error] [Thread-3 (]: 3 of 4 ERROR creating sql view model public_staging.stg_ratings ................ [[31mERROR[0m in 0.05s]
+[0m20:13:15.776405 [debug] [Thread-2 (]: Finished running node model.recomendador_movies.stg_movies
+[0m20:13:15.776024 [error] [Thread-1 (]: 1 of 4 ERROR creating sql view model public_staging.stg_links .................. [[31mERROR[0m in 0.05s]
+[0m20:13:15.776620 [debug] [Thread-7 (]: Marking all children of 'model.recomendador_movies.stg_tags' to be skipped because of status 'error'.  Reason: Database Error in model stg_tags (models/staging/stg_tags.sql)
+  column "userid" does not exist
+  LINE 13:         userid as user_id,
+                   ^
+  HINT:  Perhaps you meant to reference the column "source.userId".
+  compiled code at target/run/recomendador_movies/models/staging/stg_tags.sql.
+[0m20:13:15.776812 [debug] [Thread-3 (]: Finished running node model.recomendador_movies.stg_ratings
+[0m20:13:15.777001 [debug] [Thread-1 (]: Finished running node model.recomendador_movies.stg_links
+[0m20:13:15.777408 [debug] [Thread-7 (]: Marking all children of 'model.recomendador_movies.stg_movies' to be skipped because of status 'error'.  Reason: Database Error in model stg_movies (models/staging/stg_movies.sql)
+  column "movieid" does not exist
+  LINE 13:         movieid as movie_id,
+                   ^
+  HINT:  Perhaps you meant to reference the column "source.movieId".
+  compiled code at target/run/recomendador_movies/models/staging/stg_movies.sql.
+[0m20:13:15.777594 [debug] [Thread-7 (]: Marking all children of 'model.recomendador_movies.stg_ratings' to be skipped because of status 'error'.  Reason: Database Error in model stg_ratings (models/staging/stg_ratings.sql)
+  column "userid" does not exist
+  LINE 13:         userid as user_id,
+                   ^
+  HINT:  Perhaps you meant to reference the column "source.userId".
+  compiled code at target/run/recomendador_movies/models/staging/stg_ratings.sql.
+[0m20:13:15.777738 [debug] [Thread-7 (]: Marking all children of 'model.recomendador_movies.stg_links' to be skipped because of status 'error'.  Reason: Database Error in model stg_links (models/staging/stg_links.sql)
+  column "movieid" does not exist
+  LINE 13:         movieid as movie_id,
+                   ^
+  HINT:  Perhaps you meant to reference the column "source.movieId".
+  compiled code at target/run/recomendador_movies/models/staging/stg_links.sql.
+[0m20:13:15.778223 [debug] [MainThread]: On master: COMMIT
+[0m20:13:15.778350 [debug] [MainThread]: Using postgres connection "master"
+[0m20:13:15.778449 [debug] [MainThread]: On master: COMMIT
+[0m20:13:15.778535 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m20:13:15.787053 [debug] [MainThread]: SQL status: COMMIT in 0.008 seconds
+[0m20:13:15.787255 [debug] [MainThread]: On master: Close
+[0m20:13:15.787433 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m20:13:15.787535 [debug] [MainThread]: Connection 'model.recomendador_movies.stg_links' was properly closed.
+[0m20:13:15.787627 [debug] [MainThread]: Connection 'model.recomendador_movies.stg_tags' was properly closed.
+[0m20:13:15.787715 [debug] [MainThread]: Connection 'model.recomendador_movies.stg_movies' was properly closed.
+[0m20:13:15.787795 [debug] [MainThread]: Connection 'model.recomendador_movies.stg_ratings' was properly closed.
+[0m20:13:15.787920 [info ] [MainThread]: 
+[0m20:13:15.788040 [info ] [MainThread]: Finished running 4 view models in 0 hours 0 minutes and 0.16 seconds (0.16s).
+[0m20:13:15.788406 [debug] [MainThread]: Command end result
+[0m20:13:15.795850 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/manuelcabreramoreno/Desktop/Recomendation_system/target/manifest.json
+[0m20:13:15.796596 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/manuelcabreramoreno/Desktop/Recomendation_system/target/semantic_manifest.json
+[0m20:13:15.799509 [debug] [MainThread]: Wrote artifact RunExecutionResult to /Users/manuelcabreramoreno/Desktop/Recomendation_system/target/run_results.json
+[0m20:13:15.799692 [info ] [MainThread]: 
+[0m20:13:15.799833 [info ] [MainThread]: [31mCompleted with 4 errors, 0 partial successes, and 0 warnings:[0m
+[0m20:13:15.799950 [info ] [MainThread]: 
+[0m20:13:15.800085 [error] [MainThread]: [31mFailure in model stg_tags (models/staging/stg_tags.sql)[0m
+[0m20:13:15.800216 [error] [MainThread]:   Database Error in model stg_tags (models/staging/stg_tags.sql)
+  column "userid" does not exist
+  LINE 13:         userid as user_id,
+                   ^
+  HINT:  Perhaps you meant to reference the column "source.userId".
+  compiled code at target/run/recomendador_movies/models/staging/stg_tags.sql
+[0m20:13:15.800320 [info ] [MainThread]: 
+[0m20:13:15.800464 [info ] [MainThread]:   compiled code at target/compiled/recomendador_movies/models/staging/stg_tags.sql
+[0m20:13:15.800607 [info ] [MainThread]: 
+[0m20:13:15.800740 [error] [MainThread]: [31mFailure in model stg_movies (models/staging/stg_movies.sql)[0m
+[0m20:13:15.800869 [error] [MainThread]:   Database Error in model stg_movies (models/staging/stg_movies.sql)
+  column "movieid" does not exist
+  LINE 13:         movieid as movie_id,
+                   ^
+  HINT:  Perhaps you meant to reference the column "source.movieId".
+  compiled code at target/run/recomendador_movies/models/staging/stg_movies.sql
+[0m20:13:15.800969 [info ] [MainThread]: 
+[0m20:13:15.801086 [info ] [MainThread]:   compiled code at target/compiled/recomendador_movies/models/staging/stg_movies.sql
+[0m20:13:15.801185 [info ] [MainThread]: 
+[0m20:13:15.801299 [error] [MainThread]: [31mFailure in model stg_ratings (models/staging/stg_ratings.sql)[0m
+[0m20:13:15.801419 [error] [MainThread]:   Database Error in model stg_ratings (models/staging/stg_ratings.sql)
+  column "userid" does not exist
+  LINE 13:         userid as user_id,
+                   ^
+  HINT:  Perhaps you meant to reference the column "source.userId".
+  compiled code at target/run/recomendador_movies/models/staging/stg_ratings.sql
+[0m20:13:15.801515 [info ] [MainThread]: 
+[0m20:13:15.801624 [info ] [MainThread]:   compiled code at target/compiled/recomendador_movies/models/staging/stg_ratings.sql
+[0m20:13:15.801720 [info ] [MainThread]: 
+[0m20:13:15.801836 [error] [MainThread]: [31mFailure in model stg_links (models/staging/stg_links.sql)[0m
+[0m20:13:15.801953 [error] [MainThread]:   Database Error in model stg_links (models/staging/stg_links.sql)
+  column "movieid" does not exist
+  LINE 13:         movieid as movie_id,
+                   ^
+  HINT:  Perhaps you meant to reference the column "source.movieId".
+  compiled code at target/run/recomendador_movies/models/staging/stg_links.sql
+[0m20:13:15.802048 [info ] [MainThread]: 
+[0m20:13:15.802159 [info ] [MainThread]:   compiled code at target/compiled/recomendador_movies/models/staging/stg_links.sql
+[0m20:13:15.802253 [info ] [MainThread]: 
+[0m20:13:15.802369 [info ] [MainThread]: Done. PASS=0 WARN=0 ERROR=4 SKIP=0 NO-OP=0 TOTAL=4
+[0m20:13:15.802589 [warn ] [MainThread]: [[33mWARNING[0m][DeprecationsSummary]: Deprecated functionality
+Summary of encountered deprecations:
+- ModelParamUsageDeprecation: 1 occurrence
+To see all deprecation instances instead of just the first occurrence of each,
+run command again with the `--show-all-deprecations` flag. You may also need to
+run with `--no-partial-parse` as some deprecations are only encountered during
+parsing.
+[0m20:13:15.803357 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 0.7587874, "process_in_blocks": "0", "process_kernel_time": 0.128682, "process_mem_max_rss": "142262272", "process_out_blocks": "0", "process_user_time": 1.045966}
+[0m20:13:15.803539 [debug] [MainThread]: Command `dbt run` failed at 20:13:15.803505 after 0.76 seconds
+[0m20:13:15.803695 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x110e937d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1145d2c90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1145d34d0>]}
+[0m20:13:15.803837 [debug] [MainThread]: Flushing usage events
+[0m20:13:16.360109 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m20:15:16.899797 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108cf4830>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a88bc50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a88bb10>]}
+
+
+============================== 20:15:16.901519 | 2e70fbc7-6eec-4a27-b03f-dcbb72e0aeeb ==============================
+[0m20:15:16.901519 [info ] [MainThread]: Running with dbt=1.11.2
+[0m20:15:16.901776 [debug] [MainThread]: running dbt with arguments {'log_path': '/Users/manuelcabreramoreno/Desktop/Recomendation_system/logs', 'partial_parse': 'True', 'log_format': 'default', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'write_json': 'True', 'invocation_command': 'dbt run --select staging', 'no_print': 'None', 'use_experimental_parser': 'False', 'warn_error': 'None', 'version_check': 'True', 'static_parser': 'True', 'printer_width': '80', 'quiet': 'False', 'target_path': 'None', 'use_colors': 'True', 'send_anonymous_usage_stats': 'True', 'indirect_selection': 'eager', 'debug': 'False', 'profiles_dir': '/Users/manuelcabreramoreno/.dbt', 'log_cache_events': 'False', 'empty': 'False', 'introspect': 'True', 'fail_fast': 'False', 'cache_selected_only': 'False'}
+[0m20:15:16.956230 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '2e70fbc7-6eec-4a27-b03f-dcbb72e0aeeb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108fdcfc0>]}
+[0m20:15:16.974882 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '2e70fbc7-6eec-4a27-b03f-dcbb72e0aeeb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a955370>]}
+[0m20:15:16.975191 [info ] [MainThread]: Registered adapter: postgres=1.10.0
+[0m20:15:17.005928 [debug] [MainThread]: checksum: 3d40d8bbe1bef07db1c24822f2dbfff8bc07f2a48ed4fe2658a40653aec0b54b, vars: {}, profile: , target: , version: 1.11.2
+[0m20:15:17.046682 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 4 files changed.
+[0m20:15:17.046952 [debug] [MainThread]: Partial parsing: updated file: recomendador_movies://models/staging/stg_movies.sql
+[0m20:15:17.047101 [debug] [MainThread]: Partial parsing: updated file: recomendador_movies://models/staging/stg_ratings.sql
+[0m20:15:17.047239 [debug] [MainThread]: Partial parsing: updated file: recomendador_movies://models/staging/stg_tags.sql
+[0m20:15:17.047364 [debug] [MainThread]: Partial parsing: updated file: recomendador_movies://models/staging/stg_links.sql
+[0m20:15:17.196853 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 2 unused configuration paths:
+- models.recomendador_movies.marts
+- models.recomendador_movies.intermediate
+[0m20:15:17.200977 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '2e70fbc7-6eec-4a27-b03f-dcbb72e0aeeb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10bc5e650>]}
+[0m20:15:17.228701 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/manuelcabreramoreno/Desktop/Recomendation_system/target/manifest.json
+[0m20:15:17.229443 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/manuelcabreramoreno/Desktop/Recomendation_system/target/semantic_manifest.json
+[0m20:15:17.234550 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '2e70fbc7-6eec-4a27-b03f-dcbb72e0aeeb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b82ce60>]}
+[0m20:15:17.234727 [info ] [MainThread]: Found 4 models, 8 data tests, 4 sources, 463 macros
+[0m20:15:17.234866 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '2e70fbc7-6eec-4a27-b03f-dcbb72e0aeeb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b7fce50>]}
+[0m20:15:17.235524 [info ] [MainThread]: 
+[0m20:15:17.235660 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m20:15:17.235772 [info ] [MainThread]: 
+[0m20:15:17.235954 [debug] [MainThread]: Acquiring new postgres connection 'master'
+[0m20:15:17.237260 [debug] [ThreadPool]: Acquiring new postgres connection 'list_Recomendador'
+[0m20:15:17.254992 [debug] [ThreadPool]: Using postgres connection "list_Recomendador"
+[0m20:15:17.255191 [debug] [ThreadPool]: On list_Recomendador: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "connection_name": "list_Recomendador"} */
+
+    select distinct nspname from pg_namespace
+  
+[0m20:15:17.255319 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m20:15:17.271533 [debug] [ThreadPool]: SQL status: SELECT 6 in 0.016 seconds
+[0m20:15:17.272033 [debug] [ThreadPool]: On list_Recomendador: Close
+[0m20:15:17.272513 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_Recomendador, now list_Recomendador_public_staging)
+[0m20:15:17.274404 [debug] [ThreadPool]: Using postgres connection "list_Recomendador_public_staging"
+[0m20:15:17.274539 [debug] [ThreadPool]: On list_Recomendador_public_staging: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "connection_name": "list_Recomendador_public_staging"} */
+select
+      'Recomendador' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'public_staging'
+    union all
+    select
+      'Recomendador' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'public_staging'
+    union all
+    select
+      'Recomendador' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'public_staging'
+  
+[0m20:15:17.274646 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m20:15:17.287932 [debug] [ThreadPool]: SQL status: SELECT 0 in 0.013 seconds
+[0m20:15:17.288394 [debug] [ThreadPool]: On list_Recomendador_public_staging: ROLLBACK
+[0m20:15:17.288588 [debug] [ThreadPool]: On list_Recomendador_public_staging: Close
+[0m20:15:17.290023 [debug] [MainThread]: Using postgres connection "master"
+[0m20:15:17.290173 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "connection_name": "master"} */
+select distinct
+        dependent_namespace.nspname as dependent_schema,
+        dependent_class.relname as dependent_name,
+        referenced_namespace.nspname as referenced_schema,
+        referenced_class.relname as referenced_name
+
+    -- Query for views: views are entries in pg_class with an entry in pg_rewrite, but we avoid
+    -- a seq scan on pg_rewrite by leveraging the fact there is an "internal" row in pg_depend for
+    -- the view...
+    from pg_class as dependent_class
+    join pg_namespace as dependent_namespace on dependent_namespace.oid = dependent_class.relnamespace
+    join pg_depend as dependent_depend on dependent_depend.refobjid = dependent_class.oid
+        and dependent_depend.classid = 'pg_rewrite'::regclass
+        and dependent_depend.refclassid = 'pg_class'::regclass
+        and dependent_depend.deptype = 'i'
+
+    -- ... and via pg_depend (that has a row per column, hence the need for "distinct" above, and
+    -- making sure to exclude the internal row to avoid a view appearing to depend on itself)...
+    join pg_depend as joining_depend on joining_depend.objid = dependent_depend.objid
+        and joining_depend.classid = 'pg_rewrite'::regclass
+        and joining_depend.refclassid = 'pg_class'::regclass
+        and joining_depend.refobjid != dependent_depend.refobjid
+
+    -- ... we can find the tables they query from in pg_class, but excluding system tables. Note we
+    -- don't need need to exclude _dependent_ system tables, because they only query from other
+    -- system tables, and so are automatically excluded by excluding _referenced_ system tables
+    join pg_class as referenced_class on referenced_class.oid = joining_depend.refobjid
+    join pg_namespace as referenced_namespace on referenced_namespace.oid = referenced_class.relnamespace
+        and referenced_namespace.nspname != 'information_schema'
+        and referenced_namespace.nspname not like 'pg\_%'
+
+    order by
+        dependent_schema, dependent_name, referenced_schema, referenced_name;
+[0m20:15:17.290309 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m20:15:17.301558 [debug] [MainThread]: SQL status: SELECT 0 in 0.011 seconds
+[0m20:15:17.301986 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '2e70fbc7-6eec-4a27-b03f-dcbb72e0aeeb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10bfc7110>]}
+[0m20:15:17.302162 [debug] [MainThread]: On master: ROLLBACK
+[0m20:15:17.302377 [debug] [MainThread]: On master: COMMIT
+[0m20:15:17.302481 [debug] [MainThread]: Using postgres connection "master"
+[0m20:15:17.302571 [debug] [MainThread]: On master: COMMIT
+[0m20:15:17.302806 [debug] [MainThread]: SQL status: COMMIT in 0.000 seconds
+[0m20:15:17.302906 [debug] [MainThread]: On master: Close
+[0m20:15:17.304030 [debug] [Thread-4 (]: Began running node model.recomendador_movies.stg_tags
+[0m20:15:17.304194 [debug] [Thread-1 (]: Began running node model.recomendador_movies.stg_links
+[0m20:15:17.304325 [debug] [Thread-3 (]: Began running node model.recomendador_movies.stg_ratings
+[0m20:15:17.304443 [debug] [Thread-2 (]: Began running node model.recomendador_movies.stg_movies
+[0m20:15:17.304618 [info ] [Thread-4 (]: 4 of 4 START sql view model public_staging.stg_tags ............................ [RUN]
+[0m20:15:17.304859 [info ] [Thread-1 (]: 1 of 4 START sql view model public_staging.stg_links ........................... [RUN]
+[0m20:15:17.305064 [info ] [Thread-3 (]: 3 of 4 START sql view model public_staging.stg_ratings ......................... [RUN]
+[0m20:15:17.305237 [info ] [Thread-2 (]: 2 of 4 START sql view model public_staging.stg_movies .......................... [RUN]
+[0m20:15:17.305432 [debug] [Thread-4 (]: Acquiring new postgres connection 'model.recomendador_movies.stg_tags'
+[0m20:15:17.305572 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_Recomendador_public_staging, now model.recomendador_movies.stg_links)
+[0m20:15:17.305727 [debug] [Thread-3 (]: Acquiring new postgres connection 'model.recomendador_movies.stg_ratings'
+[0m20:15:17.305878 [debug] [Thread-2 (]: Acquiring new postgres connection 'model.recomendador_movies.stg_movies'
+[0m20:15:17.306000 [debug] [Thread-4 (]: Began compiling node model.recomendador_movies.stg_tags
+[0m20:15:17.306119 [debug] [Thread-1 (]: Began compiling node model.recomendador_movies.stg_links
+[0m20:15:17.306230 [debug] [Thread-3 (]: Began compiling node model.recomendador_movies.stg_ratings
+[0m20:15:17.306339 [debug] [Thread-2 (]: Began compiling node model.recomendador_movies.stg_movies
+[0m20:15:17.308798 [debug] [Thread-4 (]: Writing injected SQL for node "model.recomendador_movies.stg_tags"
+[0m20:15:17.309605 [debug] [Thread-1 (]: Writing injected SQL for node "model.recomendador_movies.stg_links"
+[0m20:15:17.310565 [debug] [Thread-3 (]: Writing injected SQL for node "model.recomendador_movies.stg_ratings"
+[0m20:15:17.311295 [debug] [Thread-2 (]: Writing injected SQL for node "model.recomendador_movies.stg_movies"
+[0m20:15:17.311749 [debug] [Thread-2 (]: Began executing node model.recomendador_movies.stg_movies
+[0m20:15:17.317909 [debug] [Thread-3 (]: Began executing node model.recomendador_movies.stg_ratings
+[0m20:15:17.323690 [debug] [Thread-2 (]: Writing runtime sql for node "model.recomendador_movies.stg_movies"
+[0m20:15:17.323843 [debug] [Thread-1 (]: Began executing node model.recomendador_movies.stg_links
+[0m20:15:17.323953 [debug] [Thread-4 (]: Began executing node model.recomendador_movies.stg_tags
+[0m20:15:17.326358 [debug] [Thread-3 (]: Writing runtime sql for node "model.recomendador_movies.stg_ratings"
+[0m20:15:17.327357 [debug] [Thread-1 (]: Writing runtime sql for node "model.recomendador_movies.stg_links"
+[0m20:15:17.328457 [debug] [Thread-4 (]: Writing runtime sql for node "model.recomendador_movies.stg_tags"
+[0m20:15:17.328776 [debug] [Thread-2 (]: Using postgres connection "model.recomendador_movies.stg_movies"
+[0m20:15:17.328942 [debug] [Thread-3 (]: Using postgres connection "model.recomendador_movies.stg_ratings"
+[0m20:15:17.329078 [debug] [Thread-2 (]: On model.recomendador_movies.stg_movies: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "node_id": "model.recomendador_movies.stg_movies"} */
+
+  create view "Recomendador"."public_staging"."stg_movies__dbt_tmp"
+    
+    
+  as (
+    with source as (
+    select * from "Recomendador"."raw"."movies"
+),
+
+cleaned as (
+    select
+        "movieId" as movie_id,
+        title,
+        genres
+    from source
+    where "movieId" is not null
+)
+
+select * from cleaned
+  );
+[0m20:15:17.329233 [debug] [Thread-3 (]: On model.recomendador_movies.stg_ratings: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "node_id": "model.recomendador_movies.stg_ratings"} */
+
+  create view "Recomendador"."public_staging"."stg_ratings__dbt_tmp"
+    
+    
+  as (
+    with source as (
+    select * from "Recomendador"."raw"."ratings"
+),
+
+cleaned as (
+    select
+        "userId" as user_id,
+        "movieId" as movie_id,
+        rating,
+        timestamp as rating_timestamp
+    from source
+    where "userId" is not null
+      and "movieId" is not null
+)
+
+select * from cleaned
+  );
+[0m20:15:17.329387 [debug] [Thread-1 (]: Using postgres connection "model.recomendador_movies.stg_links"
+[0m20:15:17.329509 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m20:15:17.329623 [debug] [Thread-4 (]: Using postgres connection "model.recomendador_movies.stg_tags"
+[0m20:15:17.329731 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m20:15:17.329845 [debug] [Thread-1 (]: On model.recomendador_movies.stg_links: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "node_id": "model.recomendador_movies.stg_links"} */
+
+  create view "Recomendador"."public_staging"."stg_links__dbt_tmp"
+    
+    
+  as (
+    with source as (
+    select * from "Recomendador"."raw"."links"
+),
+
+cleaned as (
+    select
+        "movieId" as movie_id,
+        "imdbId" as imdb_id,
+        "tmdbId" as tmdb_id
+    from source
+    where "movieId" is not null
+)
+
+select * from cleaned
+  );
+[0m20:15:17.330037 [debug] [Thread-4 (]: On model.recomendador_movies.stg_tags: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "node_id": "model.recomendador_movies.stg_tags"} */
+
+  create view "Recomendador"."public_staging"."stg_tags__dbt_tmp"
+    
+    
+  as (
+    with source as (
+    select * from "Recomendador"."raw"."tags"
+),
+
+cleaned as (
+    select
+        "userId" as user_id,
+        "movieId" as movie_id,
+        tag,
+        timestamp as tag_timestamp
+    from source
+    where "userId" is not null
+      and "movieId" is not null
+)
+
+select * from cleaned
+  );
+[0m20:15:17.330214 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m20:15:17.330327 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m20:15:17.350064 [debug] [Thread-2 (]: SQL status: CREATE VIEW in 0.020 seconds
+[0m20:15:17.350254 [debug] [Thread-1 (]: SQL status: CREATE VIEW in 0.020 seconds
+[0m20:15:17.350386 [debug] [Thread-3 (]: SQL status: CREATE VIEW in 0.021 seconds
+[0m20:15:17.352549 [debug] [Thread-2 (]: Using postgres connection "model.recomendador_movies.stg_movies"
+[0m20:15:17.352687 [debug] [Thread-4 (]: SQL status: CREATE VIEW in 0.022 seconds
+[0m20:15:17.353610 [debug] [Thread-1 (]: Using postgres connection "model.recomendador_movies.stg_links"
+[0m20:15:17.354576 [debug] [Thread-3 (]: Using postgres connection "model.recomendador_movies.stg_ratings"
+[0m20:15:17.354707 [debug] [Thread-2 (]: On model.recomendador_movies.stg_movies: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "node_id": "model.recomendador_movies.stg_movies"} */
+alter table "Recomendador"."public_staging"."stg_movies__dbt_tmp" rename to "stg_movies"
+[0m20:15:17.355497 [debug] [Thread-4 (]: Using postgres connection "model.recomendador_movies.stg_tags"
+[0m20:15:17.355631 [debug] [Thread-1 (]: On model.recomendador_movies.stg_links: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "node_id": "model.recomendador_movies.stg_links"} */
+alter table "Recomendador"."public_staging"."stg_links__dbt_tmp" rename to "stg_links"
+[0m20:15:17.355755 [debug] [Thread-3 (]: On model.recomendador_movies.stg_ratings: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "node_id": "model.recomendador_movies.stg_ratings"} */
+alter table "Recomendador"."public_staging"."stg_ratings__dbt_tmp" rename to "stg_ratings"
+[0m20:15:17.355906 [debug] [Thread-4 (]: On model.recomendador_movies.stg_tags: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "node_id": "model.recomendador_movies.stg_tags"} */
+alter table "Recomendador"."public_staging"."stg_tags__dbt_tmp" rename to "stg_tags"
+[0m20:15:17.356282 [debug] [Thread-2 (]: SQL status: ALTER TABLE in 0.000 seconds
+[0m20:15:17.356448 [debug] [Thread-3 (]: SQL status: ALTER TABLE in 0.000 seconds
+[0m20:15:17.356570 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.001 seconds
+[0m20:15:17.356698 [debug] [Thread-4 (]: SQL status: ALTER TABLE in 0.001 seconds
+[0m20:15:17.361309 [debug] [Thread-2 (]: On model.recomendador_movies.stg_movies: COMMIT
+[0m20:15:17.361830 [debug] [Thread-3 (]: On model.recomendador_movies.stg_ratings: COMMIT
+[0m20:15:17.362330 [debug] [Thread-1 (]: On model.recomendador_movies.stg_links: COMMIT
+[0m20:15:17.362772 [debug] [Thread-4 (]: On model.recomendador_movies.stg_tags: COMMIT
+[0m20:15:17.362912 [debug] [Thread-2 (]: Using postgres connection "model.recomendador_movies.stg_movies"
+[0m20:15:17.363039 [debug] [Thread-3 (]: Using postgres connection "model.recomendador_movies.stg_ratings"
+[0m20:15:17.363160 [debug] [Thread-1 (]: Using postgres connection "model.recomendador_movies.stg_links"
+[0m20:15:17.363281 [debug] [Thread-4 (]: Using postgres connection "model.recomendador_movies.stg_tags"
+[0m20:15:17.363398 [debug] [Thread-2 (]: On model.recomendador_movies.stg_movies: COMMIT
+[0m20:15:17.363515 [debug] [Thread-3 (]: On model.recomendador_movies.stg_ratings: COMMIT
+[0m20:15:17.363632 [debug] [Thread-1 (]: On model.recomendador_movies.stg_links: COMMIT
+[0m20:15:17.363747 [debug] [Thread-4 (]: On model.recomendador_movies.stg_tags: COMMIT
+[0m20:15:17.364527 [debug] [Thread-2 (]: SQL status: COMMIT in 0.001 seconds
+[0m20:15:17.366578 [debug] [Thread-2 (]: Applying DROP to: "Recomendador"."public_staging"."stg_movies__dbt_backup"
+[0m20:15:17.366724 [debug] [Thread-3 (]: SQL status: COMMIT in 0.003 seconds
+[0m20:15:17.368371 [debug] [Thread-2 (]: Using postgres connection "model.recomendador_movies.stg_movies"
+[0m20:15:17.368508 [debug] [Thread-1 (]: SQL status: COMMIT in 0.005 seconds
+[0m20:15:17.368635 [debug] [Thread-4 (]: SQL status: COMMIT in 0.005 seconds
+[0m20:15:17.369252 [debug] [Thread-3 (]: Applying DROP to: "Recomendador"."public_staging"."stg_ratings__dbt_backup"
+[0m20:15:17.369388 [debug] [Thread-2 (]: On model.recomendador_movies.stg_movies: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "node_id": "model.recomendador_movies.stg_movies"} */
+drop view if exists "Recomendador"."public_staging"."stg_movies__dbt_backup" cascade
+[0m20:15:17.370106 [debug] [Thread-1 (]: Applying DROP to: "Recomendador"."public_staging"."stg_links__dbt_backup"
+[0m20:15:17.370689 [debug] [Thread-4 (]: Applying DROP to: "Recomendador"."public_staging"."stg_tags__dbt_backup"
+[0m20:15:17.370945 [debug] [Thread-3 (]: Using postgres connection "model.recomendador_movies.stg_ratings"
+[0m20:15:17.371227 [debug] [Thread-1 (]: Using postgres connection "model.recomendador_movies.stg_links"
+[0m20:15:17.371378 [debug] [Thread-2 (]: SQL status: DROP VIEW in 0.000 seconds
+[0m20:15:17.371613 [debug] [Thread-4 (]: Using postgres connection "model.recomendador_movies.stg_tags"
+[0m20:15:17.371739 [debug] [Thread-3 (]: On model.recomendador_movies.stg_ratings: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "node_id": "model.recomendador_movies.stg_ratings"} */
+drop view if exists "Recomendador"."public_staging"."stg_ratings__dbt_backup" cascade
+[0m20:15:17.371859 [debug] [Thread-1 (]: On model.recomendador_movies.stg_links: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "node_id": "model.recomendador_movies.stg_links"} */
+drop view if exists "Recomendador"."public_staging"."stg_links__dbt_backup" cascade
+[0m20:15:17.372695 [debug] [Thread-2 (]: On model.recomendador_movies.stg_movies: Close
+[0m20:15:17.372828 [debug] [Thread-4 (]: On model.recomendador_movies.stg_tags: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "node_id": "model.recomendador_movies.stg_tags"} */
+drop view if exists "Recomendador"."public_staging"."stg_tags__dbt_backup" cascade
+[0m20:15:17.373248 [debug] [Thread-3 (]: SQL status: DROP VIEW in 0.000 seconds
+[0m20:15:17.373377 [debug] [Thread-4 (]: SQL status: DROP VIEW in 0.000 seconds
+[0m20:15:17.373725 [debug] [Thread-1 (]: SQL status: DROP VIEW in 0.001 seconds
+[0m20:15:17.374175 [debug] [Thread-3 (]: On model.recomendador_movies.stg_ratings: Close
+[0m20:15:17.374612 [debug] [Thread-4 (]: On model.recomendador_movies.stg_tags: Close
+[0m20:15:17.375002 [debug] [Thread-1 (]: On model.recomendador_movies.stg_links: Close
+[0m20:15:17.375281 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '2e70fbc7-6eec-4a27-b03f-dcbb72e0aeeb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10bfa3dd0>]}
+[0m20:15:17.375437 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '2e70fbc7-6eec-4a27-b03f-dcbb72e0aeeb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10bfaba10>]}
+[0m20:15:17.375563 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '2e70fbc7-6eec-4a27-b03f-dcbb72e0aeeb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10bfabc20>]}
+[0m20:15:17.375809 [info ] [Thread-2 (]: 2 of 4 OK created sql view model public_staging.stg_movies ..................... [[32mCREATE VIEW[0m in 0.07s]
+[0m20:15:17.375999 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '2e70fbc7-6eec-4a27-b03f-dcbb72e0aeeb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d40c230>]}
+[0m20:15:17.376215 [info ] [Thread-4 (]: 4 of 4 OK created sql view model public_staging.stg_tags ....................... [[32mCREATE VIEW[0m in 0.07s]
+[0m20:15:17.376440 [info ] [Thread-3 (]: 3 of 4 OK created sql view model public_staging.stg_ratings .................... [[32mCREATE VIEW[0m in 0.07s]
+[0m20:15:17.376644 [debug] [Thread-2 (]: Finished running node model.recomendador_movies.stg_movies
+[0m20:15:17.376826 [info ] [Thread-1 (]: 1 of 4 OK created sql view model public_staging.stg_links ...................... [[32mCREATE VIEW[0m in 0.07s]
+[0m20:15:17.377036 [debug] [Thread-4 (]: Finished running node model.recomendador_movies.stg_tags
+[0m20:15:17.377208 [debug] [Thread-3 (]: Finished running node model.recomendador_movies.stg_ratings
+[0m20:15:17.377428 [debug] [Thread-1 (]: Finished running node model.recomendador_movies.stg_links
+[0m20:15:17.378340 [debug] [MainThread]: On master: COMMIT
+[0m20:15:17.378462 [debug] [MainThread]: Using postgres connection "master"
+[0m20:15:17.378551 [debug] [MainThread]: On master: COMMIT
+[0m20:15:17.378633 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m20:15:17.388313 [debug] [MainThread]: SQL status: COMMIT in 0.010 seconds
+[0m20:15:17.388811 [debug] [MainThread]: On master: Close
+[0m20:15:17.389259 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m20:15:17.389539 [debug] [MainThread]: Connection 'model.recomendador_movies.stg_links' was properly closed.
+[0m20:15:17.391476 [debug] [MainThread]: Connection 'model.recomendador_movies.stg_tags' was properly closed.
+[0m20:15:17.392071 [debug] [MainThread]: Connection 'model.recomendador_movies.stg_ratings' was properly closed.
+[0m20:15:17.392390 [debug] [MainThread]: Connection 'model.recomendador_movies.stg_movies' was properly closed.
+[0m20:15:17.392767 [info ] [MainThread]: 
+[0m20:15:17.393192 [info ] [MainThread]: Finished running 4 view models in 0 hours 0 minutes and 0.16 seconds (0.16s).
+[0m20:15:17.393676 [debug] [MainThread]: Command end result
+[0m20:15:17.406850 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/manuelcabreramoreno/Desktop/Recomendation_system/target/manifest.json
+[0m20:15:17.408828 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/manuelcabreramoreno/Desktop/Recomendation_system/target/semantic_manifest.json
+[0m20:15:17.412050 [debug] [MainThread]: Wrote artifact RunExecutionResult to /Users/manuelcabreramoreno/Desktop/Recomendation_system/target/run_results.json
+[0m20:15:17.412208 [info ] [MainThread]: 
+[0m20:15:17.412354 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m20:15:17.412463 [info ] [MainThread]: 
+[0m20:15:17.412579 [info ] [MainThread]: Done. PASS=4 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=4
+[0m20:15:17.413289 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 0.5382216, "process_in_blocks": "0", "process_kernel_time": 0.127605, "process_mem_max_rss": "140099584", "process_out_blocks": "0", "process_user_time": 0.858046}
+[0m20:15:17.413451 [debug] [MainThread]: Command `dbt run` succeeded at 20:15:17.413420 after 0.54 seconds
+[0m20:15:17.413585 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a9342f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x104c0dda0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1073acb30>]}
+[0m20:15:17.413704 [debug] [MainThread]: Flushing usage events
+[0m20:15:17.966153 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m20:16:05.736413 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107c98830>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108affc50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108affb10>]}
+
+
+============================== 20:16:05.738053 | 8e5ec14f-b273-43d9-8b29-7d2d9b83bb2e ==============================
+[0m20:16:05.738053 [info ] [MainThread]: Running with dbt=1.11.2
+[0m20:16:05.738306 [debug] [MainThread]: running dbt with arguments {'warn_error': 'None', 'use_colors': 'True', 'fail_fast': 'False', 'indirect_selection': 'eager', 'send_anonymous_usage_stats': 'True', 'debug': 'False', 'printer_width': '80', 'log_format': 'default', 'no_print': 'None', 'version_check': 'True', 'introspect': 'True', 'profiles_dir': '/Users/manuelcabreramoreno/.dbt', 'partial_parse': 'True', 'write_json': 'True', 'quiet': 'False', 'log_cache_events': 'False', 'target_path': 'None', 'static_parser': 'True', 'empty': 'None', 'cache_selected_only': 'False', 'use_experimental_parser': 'False', 'log_path': '/Users/manuelcabreramoreno/Desktop/Recomendation_system/logs', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'invocation_command': 'dbt test --select staging'}
+[0m20:16:05.792597 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '8e5ec14f-b273-43d9-8b29-7d2d9b83bb2e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107e50fc0>]}
+[0m20:16:05.811643 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '8e5ec14f-b273-43d9-8b29-7d2d9b83bb2e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108bc9370>]}
+[0m20:16:05.811978 [info ] [MainThread]: Registered adapter: postgres=1.10.0
+[0m20:16:05.842086 [debug] [MainThread]: checksum: 3d40d8bbe1bef07db1c24822f2dbfff8bc07f2a48ed4fe2658a40653aec0b54b, vars: {}, profile: , target: , version: 1.11.2
+[0m20:16:05.882387 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m20:16:05.882560 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m20:16:05.882662 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m20:16:05.884418 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 2 unused configuration paths:
+- models.recomendador_movies.intermediate
+- models.recomendador_movies.marts
+[0m20:16:05.898819 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '8e5ec14f-b273-43d9-8b29-7d2d9b83bb2e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108b9e250>]}
+[0m20:16:05.927034 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/manuelcabreramoreno/Desktop/Recomendation_system/target/manifest.json
+[0m20:16:05.927930 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/manuelcabreramoreno/Desktop/Recomendation_system/target/semantic_manifest.json
+[0m20:16:05.937378 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '8e5ec14f-b273-43d9-8b29-7d2d9b83bb2e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109d38e60>]}
+[0m20:16:05.937572 [info ] [MainThread]: Found 4 models, 8 data tests, 4 sources, 463 macros
+[0m20:16:05.937704 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '8e5ec14f-b273-43d9-8b29-7d2d9b83bb2e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109cd6b30>]}
+[0m20:16:05.938400 [info ] [MainThread]: 
+[0m20:16:05.938525 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m20:16:05.938626 [info ] [MainThread]: 
+[0m20:16:05.938807 [debug] [MainThread]: Acquiring new postgres connection 'master'
+[0m20:16:05.940264 [debug] [ThreadPool]: Acquiring new postgres connection 'list_Recomendador_public_staging'
+[0m20:16:05.958695 [debug] [ThreadPool]: Using postgres connection "list_Recomendador_public_staging"
+[0m20:16:05.958904 [debug] [ThreadPool]: On list_Recomendador_public_staging: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "connection_name": "list_Recomendador_public_staging"} */
+select
+      'Recomendador' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'public_staging'
+    union all
+    select
+      'Recomendador' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'public_staging'
+    union all
+    select
+      'Recomendador' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'public_staging'
+  
+[0m20:16:05.959022 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m20:16:05.976232 [debug] [ThreadPool]: SQL status: SELECT 4 in 0.017 seconds
+[0m20:16:05.976999 [debug] [ThreadPool]: On list_Recomendador_public_staging: ROLLBACK
+[0m20:16:05.977264 [debug] [ThreadPool]: On list_Recomendador_public_staging: Close
+[0m20:16:05.979178 [debug] [MainThread]: Using postgres connection "master"
+[0m20:16:05.979321 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "connection_name": "master"} */
+select distinct
+        dependent_namespace.nspname as dependent_schema,
+        dependent_class.relname as dependent_name,
+        referenced_namespace.nspname as referenced_schema,
+        referenced_class.relname as referenced_name
+
+    -- Query for views: views are entries in pg_class with an entry in pg_rewrite, but we avoid
+    -- a seq scan on pg_rewrite by leveraging the fact there is an "internal" row in pg_depend for
+    -- the view...
+    from pg_class as dependent_class
+    join pg_namespace as dependent_namespace on dependent_namespace.oid = dependent_class.relnamespace
+    join pg_depend as dependent_depend on dependent_depend.refobjid = dependent_class.oid
+        and dependent_depend.classid = 'pg_rewrite'::regclass
+        and dependent_depend.refclassid = 'pg_class'::regclass
+        and dependent_depend.deptype = 'i'
+
+    -- ... and via pg_depend (that has a row per column, hence the need for "distinct" above, and
+    -- making sure to exclude the internal row to avoid a view appearing to depend on itself)...
+    join pg_depend as joining_depend on joining_depend.objid = dependent_depend.objid
+        and joining_depend.classid = 'pg_rewrite'::regclass
+        and joining_depend.refclassid = 'pg_class'::regclass
+        and joining_depend.refobjid != dependent_depend.refobjid
+
+    -- ... we can find the tables they query from in pg_class, but excluding system tables. Note we
+    -- don't need need to exclude _dependent_ system tables, because they only query from other
+    -- system tables, and so are automatically excluded by excluding _referenced_ system tables
+    join pg_class as referenced_class on referenced_class.oid = joining_depend.refobjid
+    join pg_namespace as referenced_namespace on referenced_namespace.oid = referenced_class.relnamespace
+        and referenced_namespace.nspname != 'information_schema'
+        and referenced_namespace.nspname not like 'pg\_%'
+
+    order by
+        dependent_schema, dependent_name, referenced_schema, referenced_name;
+[0m20:16:05.979443 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m20:16:05.991867 [debug] [MainThread]: SQL status: SELECT 4 in 0.012 seconds
+[0m20:16:05.992366 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '8e5ec14f-b273-43d9-8b29-7d2d9b83bb2e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109f3a5b0>]}
+[0m20:16:05.992531 [debug] [MainThread]: On master: ROLLBACK
+[0m20:16:05.992758 [debug] [MainThread]: On master: COMMIT
+[0m20:16:05.992855 [debug] [MainThread]: Using postgres connection "master"
+[0m20:16:05.992939 [debug] [MainThread]: On master: COMMIT
+[0m20:16:05.993181 [debug] [MainThread]: SQL status: COMMIT in 0.000 seconds
+[0m20:16:05.993273 [debug] [MainThread]: On master: Close
+[0m20:16:05.994342 [debug] [Thread-4 (]: Began running node test.recomendador_movies.not_null_stg_ratings_user_id.8154d28be6
+[0m20:16:05.994550 [debug] [Thread-2 (]: Began running node test.recomendador_movies.not_null_stg_movies_movie_id.543dfa639e
+[0m20:16:05.994723 [debug] [Thread-1 (]: Began running node test.recomendador_movies.not_null_stg_links_movie_id.33c27af94a
+[0m20:16:05.994874 [debug] [Thread-3 (]: Began running node test.recomendador_movies.not_null_stg_ratings_movie_id.da65f8bf9f
+[0m20:16:05.995021 [info ] [Thread-4 (]: 4 of 8 START test not_null_stg_ratings_user_id ................................. [RUN]
+[0m20:16:05.995218 [info ] [Thread-2 (]: 2 of 8 START test not_null_stg_movies_movie_id ................................. [RUN]
+[0m20:16:05.995371 [info ] [Thread-1 (]: 1 of 8 START test not_null_stg_links_movie_id .................................. [RUN]
+[0m20:16:05.995509 [info ] [Thread-3 (]: 3 of 8 START test not_null_stg_ratings_movie_id ................................ [RUN]
+[0m20:16:05.995695 [debug] [Thread-4 (]: Acquiring new postgres connection 'test.recomendador_movies.not_null_stg_ratings_user_id.8154d28be6'
+[0m20:16:05.995837 [debug] [Thread-2 (]: Acquiring new postgres connection 'test.recomendador_movies.not_null_stg_movies_movie_id.543dfa639e'
+[0m20:16:05.995959 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_Recomendador_public_staging, now test.recomendador_movies.not_null_stg_links_movie_id.33c27af94a)
+[0m20:16:05.996088 [debug] [Thread-3 (]: Acquiring new postgres connection 'test.recomendador_movies.not_null_stg_ratings_movie_id.da65f8bf9f'
+[0m20:16:05.996204 [debug] [Thread-4 (]: Began compiling node test.recomendador_movies.not_null_stg_ratings_user_id.8154d28be6
+[0m20:16:05.996312 [debug] [Thread-2 (]: Began compiling node test.recomendador_movies.not_null_stg_movies_movie_id.543dfa639e
+[0m20:16:05.996409 [debug] [Thread-1 (]: Began compiling node test.recomendador_movies.not_null_stg_links_movie_id.33c27af94a
+[0m20:16:05.996508 [debug] [Thread-3 (]: Began compiling node test.recomendador_movies.not_null_stg_ratings_movie_id.da65f8bf9f
+[0m20:16:06.048313 [debug] [Thread-2 (]: Writing injected SQL for node "test.recomendador_movies.not_null_stg_movies_movie_id.543dfa639e"
+[0m20:16:06.048974 [debug] [Thread-4 (]: Writing injected SQL for node "test.recomendador_movies.not_null_stg_ratings_user_id.8154d28be6"
+[0m20:16:06.050122 [debug] [Thread-1 (]: Writing injected SQL for node "test.recomendador_movies.not_null_stg_links_movie_id.33c27af94a"
+[0m20:16:06.051261 [debug] [Thread-3 (]: Writing injected SQL for node "test.recomendador_movies.not_null_stg_ratings_movie_id.da65f8bf9f"
+[0m20:16:06.051781 [debug] [Thread-4 (]: Began executing node test.recomendador_movies.not_null_stg_ratings_user_id.8154d28be6
+[0m20:16:06.051925 [debug] [Thread-2 (]: Began executing node test.recomendador_movies.not_null_stg_movies_movie_id.543dfa639e
+[0m20:16:06.057733 [debug] [Thread-4 (]: Writing runtime sql for node "test.recomendador_movies.not_null_stg_ratings_user_id.8154d28be6"
+[0m20:16:06.057882 [debug] [Thread-1 (]: Began executing node test.recomendador_movies.not_null_stg_links_movie_id.33c27af94a
+[0m20:16:06.058621 [debug] [Thread-2 (]: Writing runtime sql for node "test.recomendador_movies.not_null_stg_movies_movie_id.543dfa639e"
+[0m20:16:06.058759 [debug] [Thread-3 (]: Began executing node test.recomendador_movies.not_null_stg_ratings_movie_id.da65f8bf9f
+[0m20:16:06.059579 [debug] [Thread-1 (]: Writing runtime sql for node "test.recomendador_movies.not_null_stg_links_movie_id.33c27af94a"
+[0m20:16:06.060446 [debug] [Thread-3 (]: Writing runtime sql for node "test.recomendador_movies.not_null_stg_ratings_movie_id.da65f8bf9f"
+[0m20:16:06.060766 [debug] [Thread-2 (]: Using postgres connection "test.recomendador_movies.not_null_stg_movies_movie_id.543dfa639e"
+[0m20:16:06.060918 [debug] [Thread-2 (]: On test.recomendador_movies.not_null_stg_movies_movie_id.543dfa639e: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "node_id": "test.recomendador_movies.not_null_stg_movies_movie_id.543dfa639e"} */
+
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select movie_id
+from "Recomendador"."public_staging"."stg_movies"
+where movie_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m20:16:06.061085 [debug] [Thread-1 (]: Using postgres connection "test.recomendador_movies.not_null_stg_links_movie_id.33c27af94a"
+[0m20:16:06.061219 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m20:16:06.061378 [debug] [Thread-4 (]: Using postgres connection "test.recomendador_movies.not_null_stg_ratings_user_id.8154d28be6"
+[0m20:16:06.061516 [debug] [Thread-3 (]: Using postgres connection "test.recomendador_movies.not_null_stg_ratings_movie_id.da65f8bf9f"
+[0m20:16:06.061638 [debug] [Thread-1 (]: On test.recomendador_movies.not_null_stg_links_movie_id.33c27af94a: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "node_id": "test.recomendador_movies.not_null_stg_links_movie_id.33c27af94a"} */
+
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select movie_id
+from "Recomendador"."public_staging"."stg_links"
+where movie_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m20:16:06.061819 [debug] [Thread-4 (]: On test.recomendador_movies.not_null_stg_ratings_user_id.8154d28be6: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "node_id": "test.recomendador_movies.not_null_stg_ratings_user_id.8154d28be6"} */
+
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select user_id
+from "Recomendador"."public_staging"."stg_ratings"
+where user_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m20:16:06.061966 [debug] [Thread-3 (]: On test.recomendador_movies.not_null_stg_ratings_movie_id.da65f8bf9f: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "node_id": "test.recomendador_movies.not_null_stg_ratings_movie_id.da65f8bf9f"} */
+
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select movie_id
+from "Recomendador"."public_staging"."stg_ratings"
+where movie_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m20:16:06.062107 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m20:16:06.062228 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m20:16:06.062366 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m20:16:06.085713 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.024 seconds
+[0m20:16:06.087424 [debug] [Thread-1 (]: On test.recomendador_movies.not_null_stg_links_movie_id.33c27af94a: ROLLBACK
+[0m20:16:06.087732 [debug] [Thread-1 (]: On test.recomendador_movies.not_null_stg_links_movie_id.33c27af94a: Close
+[0m20:16:06.087963 [info ] [Thread-1 (]: 1 of 8 PASS not_null_stg_links_movie_id ........................................ [[32mPASS[0m in 0.09s]
+[0m20:16:06.088182 [debug] [Thread-1 (]: Finished running node test.recomendador_movies.not_null_stg_links_movie_id.33c27af94a
+[0m20:16:06.088324 [debug] [Thread-1 (]: Began running node test.recomendador_movies.not_null_stg_tags_movie_id.5d9d955dcf
+[0m20:16:06.088505 [info ] [Thread-1 (]: 5 of 8 START test not_null_stg_tags_movie_id ................................... [RUN]
+[0m20:16:06.088694 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.recomendador_movies.not_null_stg_links_movie_id.33c27af94a, now test.recomendador_movies.not_null_stg_tags_movie_id.5d9d955dcf)
+[0m20:16:06.088825 [debug] [Thread-1 (]: Began compiling node test.recomendador_movies.not_null_stg_tags_movie_id.5d9d955dcf
+[0m20:16:06.090294 [debug] [Thread-1 (]: Writing injected SQL for node "test.recomendador_movies.not_null_stg_tags_movie_id.5d9d955dcf"
+[0m20:16:06.090496 [debug] [Thread-2 (]: SQL status: SELECT 1 in 0.029 seconds
+[0m20:16:06.091006 [debug] [Thread-2 (]: On test.recomendador_movies.not_null_stg_movies_movie_id.543dfa639e: ROLLBACK
+[0m20:16:06.091150 [debug] [Thread-1 (]: Began executing node test.recomendador_movies.not_null_stg_tags_movie_id.5d9d955dcf
+[0m20:16:06.091276 [debug] [Thread-2 (]: On test.recomendador_movies.not_null_stg_movies_movie_id.543dfa639e: Close
+[0m20:16:06.092122 [debug] [Thread-1 (]: Writing runtime sql for node "test.recomendador_movies.not_null_stg_tags_movie_id.5d9d955dcf"
+[0m20:16:06.092340 [info ] [Thread-2 (]: 2 of 8 PASS not_null_stg_movies_movie_id ....................................... [[32mPASS[0m in 0.10s]
+[0m20:16:06.092571 [debug] [Thread-2 (]: Finished running node test.recomendador_movies.not_null_stg_movies_movie_id.543dfa639e
+[0m20:16:06.092733 [debug] [Thread-2 (]: Began running node test.recomendador_movies.not_null_stg_tags_user_id.0358e7cac8
+[0m20:16:06.092885 [info ] [Thread-2 (]: 6 of 8 START test not_null_stg_tags_user_id .................................... [RUN]
+[0m20:16:06.093031 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.recomendador_movies.not_null_stg_movies_movie_id.543dfa639e, now test.recomendador_movies.not_null_stg_tags_user_id.0358e7cac8)
+[0m20:16:06.093176 [debug] [Thread-1 (]: Using postgres connection "test.recomendador_movies.not_null_stg_tags_movie_id.5d9d955dcf"
+[0m20:16:06.093295 [debug] [Thread-2 (]: Began compiling node test.recomendador_movies.not_null_stg_tags_user_id.0358e7cac8
+[0m20:16:06.093454 [debug] [Thread-1 (]: On test.recomendador_movies.not_null_stg_tags_movie_id.5d9d955dcf: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "node_id": "test.recomendador_movies.not_null_stg_tags_movie_id.5d9d955dcf"} */
+
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select movie_id
+from "Recomendador"."public_staging"."stg_tags"
+where movie_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m20:16:06.094922 [debug] [Thread-2 (]: Writing injected SQL for node "test.recomendador_movies.not_null_stg_tags_user_id.0358e7cac8"
+[0m20:16:06.095073 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m20:16:06.095366 [debug] [Thread-2 (]: Began executing node test.recomendador_movies.not_null_stg_tags_user_id.0358e7cac8
+[0m20:16:06.096869 [debug] [Thread-2 (]: Writing runtime sql for node "test.recomendador_movies.not_null_stg_tags_user_id.0358e7cac8"
+[0m20:16:06.097283 [debug] [Thread-2 (]: Using postgres connection "test.recomendador_movies.not_null_stg_tags_user_id.0358e7cac8"
+[0m20:16:06.097426 [debug] [Thread-2 (]: On test.recomendador_movies.not_null_stg_tags_user_id.0358e7cac8: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "node_id": "test.recomendador_movies.not_null_stg_tags_user_id.0358e7cac8"} */
+
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select user_id
+from "Recomendador"."public_staging"."stg_tags"
+where user_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m20:16:06.097553 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m20:16:06.335483 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.240 seconds
+[0m20:16:06.336258 [debug] [Thread-1 (]: On test.recomendador_movies.not_null_stg_tags_movie_id.5d9d955dcf: ROLLBACK
+[0m20:16:06.336528 [debug] [Thread-1 (]: On test.recomendador_movies.not_null_stg_tags_movie_id.5d9d955dcf: Close
+[0m20:16:06.336790 [info ] [Thread-1 (]: 5 of 8 PASS not_null_stg_tags_movie_id ......................................... [[32mPASS[0m in 0.25s]
+[0m20:16:06.337006 [debug] [Thread-1 (]: Finished running node test.recomendador_movies.not_null_stg_tags_movie_id.5d9d955dcf
+[0m20:16:06.337150 [debug] [Thread-1 (]: Began running node test.recomendador_movies.unique_stg_links_movie_id.bb6eb82b73
+[0m20:16:06.337314 [info ] [Thread-1 (]: 7 of 8 START test unique_stg_links_movie_id .................................... [RUN]
+[0m20:16:06.337471 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.recomendador_movies.not_null_stg_tags_movie_id.5d9d955dcf, now test.recomendador_movies.unique_stg_links_movie_id.bb6eb82b73)
+[0m20:16:06.337599 [debug] [Thread-1 (]: Began compiling node test.recomendador_movies.unique_stg_links_movie_id.bb6eb82b73
+[0m20:16:06.340286 [debug] [Thread-1 (]: Writing injected SQL for node "test.recomendador_movies.unique_stg_links_movie_id.bb6eb82b73"
+[0m20:16:06.340522 [debug] [Thread-2 (]: SQL status: SELECT 1 in 0.243 seconds
+[0m20:16:06.341193 [debug] [Thread-2 (]: On test.recomendador_movies.not_null_stg_tags_user_id.0358e7cac8: ROLLBACK
+[0m20:16:06.341468 [debug] [Thread-2 (]: On test.recomendador_movies.not_null_stg_tags_user_id.0358e7cac8: Close
+[0m20:16:06.341717 [info ] [Thread-2 (]: 6 of 8 PASS not_null_stg_tags_user_id .......................................... [[32mPASS[0m in 0.25s]
+[0m20:16:06.341883 [debug] [Thread-1 (]: Began executing node test.recomendador_movies.unique_stg_links_movie_id.bb6eb82b73
+[0m20:16:06.342236 [debug] [Thread-2 (]: Finished running node test.recomendador_movies.not_null_stg_tags_user_id.0358e7cac8
+[0m20:16:06.343232 [debug] [Thread-1 (]: Writing runtime sql for node "test.recomendador_movies.unique_stg_links_movie_id.bb6eb82b73"
+[0m20:16:06.343391 [debug] [Thread-2 (]: Began running node test.recomendador_movies.unique_stg_movies_movie_id.51c7c15c78
+[0m20:16:06.343577 [info ] [Thread-2 (]: 8 of 8 START test unique_stg_movies_movie_id ................................... [RUN]
+[0m20:16:06.343743 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.recomendador_movies.not_null_stg_tags_user_id.0358e7cac8, now test.recomendador_movies.unique_stg_movies_movie_id.51c7c15c78)
+[0m20:16:06.343872 [debug] [Thread-2 (]: Began compiling node test.recomendador_movies.unique_stg_movies_movie_id.51c7c15c78
+[0m20:16:06.345874 [debug] [Thread-2 (]: Writing injected SQL for node "test.recomendador_movies.unique_stg_movies_movie_id.51c7c15c78"
+[0m20:16:06.346171 [debug] [Thread-1 (]: Using postgres connection "test.recomendador_movies.unique_stg_links_movie_id.bb6eb82b73"
+[0m20:16:06.346313 [debug] [Thread-1 (]: On test.recomendador_movies.unique_stg_links_movie_id.bb6eb82b73: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "node_id": "test.recomendador_movies.unique_stg_links_movie_id.bb6eb82b73"} */
+
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    movie_id as unique_field,
+    count(*) as n_records
+
+from "Recomendador"."public_staging"."stg_links"
+where movie_id is not null
+group by movie_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m20:16:06.346449 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m20:16:06.346714 [debug] [Thread-2 (]: Began executing node test.recomendador_movies.unique_stg_movies_movie_id.51c7c15c78
+[0m20:16:06.348318 [debug] [Thread-2 (]: Writing runtime sql for node "test.recomendador_movies.unique_stg_movies_movie_id.51c7c15c78"
+[0m20:16:06.348756 [debug] [Thread-2 (]: Using postgres connection "test.recomendador_movies.unique_stg_movies_movie_id.51c7c15c78"
+[0m20:16:06.348905 [debug] [Thread-2 (]: On test.recomendador_movies.unique_stg_movies_movie_id.51c7c15c78: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "node_id": "test.recomendador_movies.unique_stg_movies_movie_id.51c7c15c78"} */
+
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    movie_id as unique_field,
+    count(*) as n_records
+
+from "Recomendador"."public_staging"."stg_movies"
+where movie_id is not null
+group by movie_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m20:16:06.349037 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m20:16:06.372600 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.026 seconds
+[0m20:16:06.373855 [debug] [Thread-1 (]: On test.recomendador_movies.unique_stg_links_movie_id.bb6eb82b73: ROLLBACK
+[0m20:16:06.374197 [debug] [Thread-1 (]: On test.recomendador_movies.unique_stg_links_movie_id.bb6eb82b73: Close
+[0m20:16:06.374624 [info ] [Thread-1 (]: 7 of 8 PASS unique_stg_links_movie_id .......................................... [[32mPASS[0m in 0.04s]
+[0m20:16:06.374851 [debug] [Thread-1 (]: Finished running node test.recomendador_movies.unique_stg_links_movie_id.bb6eb82b73
+[0m20:16:06.378545 [debug] [Thread-2 (]: SQL status: SELECT 1 in 0.029 seconds
+[0m20:16:06.379309 [debug] [Thread-2 (]: On test.recomendador_movies.unique_stg_movies_movie_id.51c7c15c78: ROLLBACK
+[0m20:16:06.379571 [debug] [Thread-2 (]: On test.recomendador_movies.unique_stg_movies_movie_id.51c7c15c78: Close
+[0m20:16:06.379846 [info ] [Thread-2 (]: 8 of 8 PASS unique_stg_movies_movie_id ......................................... [[32mPASS[0m in 0.04s]
+[0m20:16:06.380058 [debug] [Thread-2 (]: Finished running node test.recomendador_movies.unique_stg_movies_movie_id.51c7c15c78
+[0m20:16:07.430171 [debug] [Thread-3 (]: SQL status: SELECT 1 in 1.367 seconds
+[0m20:16:07.431443 [debug] [Thread-4 (]: SQL status: SELECT 1 in 1.369 seconds
+[0m20:16:07.434716 [debug] [Thread-3 (]: On test.recomendador_movies.not_null_stg_ratings_movie_id.da65f8bf9f: ROLLBACK
+[0m20:16:07.436129 [debug] [Thread-4 (]: On test.recomendador_movies.not_null_stg_ratings_user_id.8154d28be6: ROLLBACK
+[0m20:16:07.436725 [debug] [Thread-3 (]: On test.recomendador_movies.not_null_stg_ratings_movie_id.da65f8bf9f: Close
+[0m20:16:07.437001 [debug] [Thread-4 (]: On test.recomendador_movies.not_null_stg_ratings_user_id.8154d28be6: Close
+[0m20:16:07.437596 [info ] [Thread-4 (]: 4 of 8 PASS not_null_stg_ratings_user_id ....................................... [[32mPASS[0m in 1.44s]
+[0m20:16:07.437931 [info ] [Thread-3 (]: 3 of 8 PASS not_null_stg_ratings_movie_id ...................................... [[32mPASS[0m in 1.44s]
+[0m20:16:07.438456 [debug] [Thread-4 (]: Finished running node test.recomendador_movies.not_null_stg_ratings_user_id.8154d28be6
+[0m20:16:07.438863 [debug] [Thread-3 (]: Finished running node test.recomendador_movies.not_null_stg_ratings_movie_id.da65f8bf9f
+[0m20:16:07.440696 [debug] [MainThread]: On master: COMMIT
+[0m20:16:07.441146 [debug] [MainThread]: Using postgres connection "master"
+[0m20:16:07.441450 [debug] [MainThread]: On master: COMMIT
+[0m20:16:07.441713 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m20:16:07.448860 [debug] [MainThread]: SQL status: COMMIT in 0.007 seconds
+[0m20:16:07.449073 [debug] [MainThread]: On master: Close
+[0m20:16:07.449251 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m20:16:07.449355 [debug] [MainThread]: Connection 'test.recomendador_movies.unique_stg_links_movie_id.bb6eb82b73' was properly closed.
+[0m20:16:07.449447 [debug] [MainThread]: Connection 'test.recomendador_movies.not_null_stg_ratings_user_id.8154d28be6' was properly closed.
+[0m20:16:07.449536 [debug] [MainThread]: Connection 'test.recomendador_movies.unique_stg_movies_movie_id.51c7c15c78' was properly closed.
+[0m20:16:07.449624 [debug] [MainThread]: Connection 'test.recomendador_movies.not_null_stg_ratings_movie_id.da65f8bf9f' was properly closed.
+[0m20:16:07.449762 [info ] [MainThread]: 
+[0m20:16:07.449893 [info ] [MainThread]: Finished running 8 data tests in 0 hours 0 minutes and 1.51 seconds (1.51s).
+[0m20:16:07.450467 [debug] [MainThread]: Command end result
+[0m20:16:07.463937 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/manuelcabreramoreno/Desktop/Recomendation_system/target/manifest.json
+[0m20:16:07.465241 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/manuelcabreramoreno/Desktop/Recomendation_system/target/semantic_manifest.json
+[0m20:16:07.469454 [debug] [MainThread]: Wrote artifact RunExecutionResult to /Users/manuelcabreramoreno/Desktop/Recomendation_system/target/run_results.json
+[0m20:16:07.469645 [info ] [MainThread]: 
+[0m20:16:07.469847 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m20:16:07.469998 [info ] [MainThread]: 
+[0m20:16:07.470157 [info ] [MainThread]: Done. PASS=8 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=8
+[0m20:16:07.472098 [debug] [MainThread]: Resource report: {"command_name": "test", "command_success": true, "command_wall_clock_time": 1.7603804, "process_in_blocks": "0", "process_kernel_time": 0.125333, "process_mem_max_rss": "135675904", "process_out_blocks": "0", "process_user_time": 0.770554}
+[0m20:16:07.472342 [debug] [MainThread]: Command `dbt test` succeeded at 20:16:07.472295 after 1.76 seconds
+[0m20:16:07.472538 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108952750>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109c9ba10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a1215a0>]}
+[0m20:16:07.472722 [debug] [MainThread]: Flushing usage events
+[0m20:16:07.976772 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m20:19:35.898659 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108424830>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10978bc50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10978bb10>]}
+
+
+============================== 20:19:35.900390 | d3e83cd5-93f8-46af-9a9b-8d8873a6bc4f ==============================
+[0m20:19:35.900390 [info ] [MainThread]: Running with dbt=1.11.2
+[0m20:19:35.900645 [debug] [MainThread]: running dbt with arguments {'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True', 'warn_error': 'None', 'invocation_command': 'dbt run --select intermediate', 'partial_parse': 'True', 'log_cache_events': 'False', 'log_path': '/Users/manuelcabreramoreno/Desktop/Recomendation_system/logs', 'target_path': 'None', 'use_experimental_parser': 'False', 'empty': 'False', 'quiet': 'False', 'profiles_dir': '/Users/manuelcabreramoreno/.dbt', 'fail_fast': 'False', 'log_format': 'default', 'write_json': 'True', 'printer_width': '80', 'introspect': 'True', 'debug': 'False', 'indirect_selection': 'eager', 'static_parser': 'True', 'no_print': 'None', 'use_colors': 'True', 'version_check': 'True', 'cache_selected_only': 'False'}
+[0m20:19:35.958652 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'd3e83cd5-93f8-46af-9a9b-8d8873a6bc4f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1085dcfc0>]}
+[0m20:19:35.977782 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'd3e83cd5-93f8-46af-9a9b-8d8873a6bc4f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a155370>]}
+[0m20:19:35.978147 [info ] [MainThread]: Registered adapter: postgres=1.10.0
+[0m20:19:36.009054 [debug] [MainThread]: checksum: 3d40d8bbe1bef07db1c24822f2dbfff8bc07f2a48ed4fe2658a40653aec0b54b, vars: {}, profile: , target: , version: 1.11.2
+[0m20:19:36.049978 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 3 files added, 0 files changed.
+[0m20:19:36.050247 [debug] [MainThread]: Partial parsing: added file: recomendador_movies://models/intermediate/int_user_preferences.sql
+[0m20:19:36.050372 [debug] [MainThread]: Partial parsing: added file: recomendador_movies://models/intermediate/int_movie_ratings_agg.sql
+[0m20:19:36.050481 [debug] [MainThread]: Partial parsing: added file: recomendador_movies://models/intermediate/int_movie_genres.sql
+[0m20:19:36.130040 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.recomendador_movies.marts
+[0m20:19:36.134285 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'd3e83cd5-93f8-46af-9a9b-8d8873a6bc4f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b101a50>]}
+[0m20:19:36.163454 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/manuelcabreramoreno/Desktop/Recomendation_system/target/manifest.json
+[0m20:19:36.164248 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/manuelcabreramoreno/Desktop/Recomendation_system/target/semantic_manifest.json
+[0m20:19:36.191020 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'd3e83cd5-93f8-46af-9a9b-8d8873a6bc4f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a803c50>]}
+[0m20:19:36.191263 [info ] [MainThread]: Found 7 models, 8 data tests, 4 sources, 463 macros
+[0m20:19:36.191417 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'd3e83cd5-93f8-46af-9a9b-8d8873a6bc4f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b1e5550>]}
+[0m20:19:36.192120 [info ] [MainThread]: 
+[0m20:19:36.192268 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m20:19:36.192376 [info ] [MainThread]: 
+[0m20:19:36.192557 [debug] [MainThread]: Acquiring new postgres connection 'master'
+[0m20:19:36.193909 [debug] [ThreadPool]: Acquiring new postgres connection 'list_Recomendador'
+[0m20:19:36.211703 [debug] [ThreadPool]: Using postgres connection "list_Recomendador"
+[0m20:19:36.211893 [debug] [ThreadPool]: On list_Recomendador: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "connection_name": "list_Recomendador"} */
+
+    select distinct nspname from pg_namespace
+  
+[0m20:19:36.211998 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m20:19:36.227064 [debug] [ThreadPool]: SQL status: SELECT 6 in 0.015 seconds
+[0m20:19:36.227602 [debug] [ThreadPool]: On list_Recomendador: Close
+[0m20:19:36.227858 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_Recomendador, now create_Recomendador_public_intermediate)
+[0m20:19:36.228013 [debug] [ThreadPool]: Creating schema "database: "Recomendador"
+schema: "public_intermediate"
+"
+[0m20:19:36.229690 [debug] [ThreadPool]: Using postgres connection "create_Recomendador_public_intermediate"
+[0m20:19:36.229807 [debug] [ThreadPool]: On create_Recomendador_public_intermediate: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "connection_name": "create_Recomendador_public_intermediate"} */
+create schema if not exists "public_intermediate"
+[0m20:19:36.229899 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m20:19:36.238126 [debug] [ThreadPool]: SQL status: CREATE SCHEMA in 0.008 seconds
+[0m20:19:36.238482 [debug] [ThreadPool]: On create_Recomendador_public_intermediate: COMMIT
+[0m20:19:36.238601 [debug] [ThreadPool]: Using postgres connection "create_Recomendador_public_intermediate"
+[0m20:19:36.238701 [debug] [ThreadPool]: On create_Recomendador_public_intermediate: COMMIT
+[0m20:19:36.239179 [debug] [ThreadPool]: SQL status: COMMIT in 0.000 seconds
+[0m20:19:36.239279 [debug] [ThreadPool]: On create_Recomendador_public_intermediate: Close
+[0m20:19:36.239775 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly create_Recomendador_public_intermediate, now list_Recomendador_public_staging)
+[0m20:19:36.239964 [debug] [ThreadPool]: Acquiring new postgres connection 'list_Recomendador_public_intermediate'
+[0m20:19:36.241881 [debug] [ThreadPool]: Using postgres connection "list_Recomendador_public_staging"
+[0m20:19:36.242443 [debug] [ThreadPool]: Using postgres connection "list_Recomendador_public_intermediate"
+[0m20:19:36.242553 [debug] [ThreadPool]: On list_Recomendador_public_staging: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "connection_name": "list_Recomendador_public_staging"} */
+select
+      'Recomendador' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'public_staging'
+    union all
+    select
+      'Recomendador' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'public_staging'
+    union all
+    select
+      'Recomendador' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'public_staging'
+  
+[0m20:19:36.242661 [debug] [ThreadPool]: On list_Recomendador_public_intermediate: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "connection_name": "list_Recomendador_public_intermediate"} */
+select
+      'Recomendador' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'public_intermediate'
+    union all
+    select
+      'Recomendador' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'public_intermediate'
+    union all
+    select
+      'Recomendador' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'public_intermediate'
+  
+[0m20:19:36.242762 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m20:19:36.242851 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m20:19:36.256479 [debug] [ThreadPool]: SQL status: SELECT 4 in 0.014 seconds
+[0m20:19:36.256615 [debug] [ThreadPool]: SQL status: SELECT 0 in 0.014 seconds
+[0m20:19:36.257132 [debug] [ThreadPool]: On list_Recomendador_public_staging: ROLLBACK
+[0m20:19:36.257543 [debug] [ThreadPool]: On list_Recomendador_public_intermediate: ROLLBACK
+[0m20:19:36.257813 [debug] [ThreadPool]: On list_Recomendador_public_staging: Close
+[0m20:19:36.257924 [debug] [ThreadPool]: On list_Recomendador_public_intermediate: Close
+[0m20:19:36.259611 [debug] [MainThread]: Using postgres connection "master"
+[0m20:19:36.259757 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "connection_name": "master"} */
+select distinct
+        dependent_namespace.nspname as dependent_schema,
+        dependent_class.relname as dependent_name,
+        referenced_namespace.nspname as referenced_schema,
+        referenced_class.relname as referenced_name
+
+    -- Query for views: views are entries in pg_class with an entry in pg_rewrite, but we avoid
+    -- a seq scan on pg_rewrite by leveraging the fact there is an "internal" row in pg_depend for
+    -- the view...
+    from pg_class as dependent_class
+    join pg_namespace as dependent_namespace on dependent_namespace.oid = dependent_class.relnamespace
+    join pg_depend as dependent_depend on dependent_depend.refobjid = dependent_class.oid
+        and dependent_depend.classid = 'pg_rewrite'::regclass
+        and dependent_depend.refclassid = 'pg_class'::regclass
+        and dependent_depend.deptype = 'i'
+
+    -- ... and via pg_depend (that has a row per column, hence the need for "distinct" above, and
+    -- making sure to exclude the internal row to avoid a view appearing to depend on itself)...
+    join pg_depend as joining_depend on joining_depend.objid = dependent_depend.objid
+        and joining_depend.classid = 'pg_rewrite'::regclass
+        and joining_depend.refclassid = 'pg_class'::regclass
+        and joining_depend.refobjid != dependent_depend.refobjid
+
+    -- ... we can find the tables they query from in pg_class, but excluding system tables. Note we
+    -- don't need need to exclude _dependent_ system tables, because they only query from other
+    -- system tables, and so are automatically excluded by excluding _referenced_ system tables
+    join pg_class as referenced_class on referenced_class.oid = joining_depend.refobjid
+    join pg_namespace as referenced_namespace on referenced_namespace.oid = referenced_class.relnamespace
+        and referenced_namespace.nspname != 'information_schema'
+        and referenced_namespace.nspname not like 'pg\_%'
+
+    order by
+        dependent_schema, dependent_name, referenced_schema, referenced_name;
+[0m20:19:36.259880 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m20:19:36.273306 [debug] [MainThread]: SQL status: SELECT 4 in 0.013 seconds
+[0m20:19:36.273760 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'd3e83cd5-93f8-46af-9a9b-8d8873a6bc4f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b4a60d0>]}
+[0m20:19:36.273936 [debug] [MainThread]: On master: ROLLBACK
+[0m20:19:36.274156 [debug] [MainThread]: On master: COMMIT
+[0m20:19:36.274260 [debug] [MainThread]: Using postgres connection "master"
+[0m20:19:36.274353 [debug] [MainThread]: On master: COMMIT
+[0m20:19:36.274603 [debug] [MainThread]: SQL status: COMMIT in 0.000 seconds
+[0m20:19:36.274704 [debug] [MainThread]: On master: Close
+[0m20:19:36.275511 [debug] [Thread-1 (]: Began running node model.recomendador_movies.int_movie_genres
+[0m20:19:36.275661 [debug] [Thread-2 (]: Began running node model.recomendador_movies.int_movie_ratings_agg
+[0m20:19:36.275833 [info ] [Thread-1 (]: 1 of 3 START sql view model public_intermediate.int_movie_genres ............... [RUN]
+[0m20:19:36.276036 [info ] [Thread-2 (]: 2 of 3 START sql view model public_intermediate.int_movie_ratings_agg .......... [RUN]
+[0m20:19:36.276200 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_Recomendador_public_staging, now model.recomendador_movies.int_movie_genres)
+[0m20:19:36.276334 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly list_Recomendador_public_intermediate, now model.recomendador_movies.int_movie_ratings_agg)
+[0m20:19:36.276459 [debug] [Thread-1 (]: Began compiling node model.recomendador_movies.int_movie_genres
+[0m20:19:36.276575 [debug] [Thread-2 (]: Began compiling node model.recomendador_movies.int_movie_ratings_agg
+[0m20:19:36.279266 [debug] [Thread-1 (]: Writing injected SQL for node "model.recomendador_movies.int_movie_genres"
+[0m20:19:36.280036 [debug] [Thread-2 (]: Writing injected SQL for node "model.recomendador_movies.int_movie_ratings_agg"
+[0m20:19:36.280401 [debug] [Thread-1 (]: Began executing node model.recomendador_movies.int_movie_genres
+[0m20:19:36.280541 [debug] [Thread-2 (]: Began executing node model.recomendador_movies.int_movie_ratings_agg
+[0m20:19:36.294349 [debug] [Thread-2 (]: Writing runtime sql for node "model.recomendador_movies.int_movie_ratings_agg"
+[0m20:19:36.294853 [debug] [Thread-1 (]: Writing runtime sql for node "model.recomendador_movies.int_movie_genres"
+[0m20:19:36.295271 [debug] [Thread-1 (]: Using postgres connection "model.recomendador_movies.int_movie_genres"
+[0m20:19:36.295421 [debug] [Thread-2 (]: Using postgres connection "model.recomendador_movies.int_movie_ratings_agg"
+[0m20:19:36.295559 [debug] [Thread-1 (]: On model.recomendador_movies.int_movie_genres: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "node_id": "model.recomendador_movies.int_movie_genres"} */
+
+  create view "Recomendador"."public_intermediate"."int_movie_genres__dbt_tmp"
+    
+    
+  as (
+    with movies as (
+    select * from "Recomendador"."public_staging"."stg_movies"
+),
+
+genres_split as (
+    select
+        movie_id,
+        unnest(string_to_array(genres, '|')) as genre
+    from movies
+    where genres is not null
+      and genres != '(no genres listed)'
+)
+
+select * from genres_split
+  );
+[0m20:19:36.295697 [debug] [Thread-2 (]: On model.recomendador_movies.int_movie_ratings_agg: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "node_id": "model.recomendador_movies.int_movie_ratings_agg"} */
+
+  create view "Recomendador"."public_intermediate"."int_movie_ratings_agg__dbt_tmp"
+    
+    
+  as (
+    with ratings as (
+    select * from "Recomendador"."public_staging"."stg_ratings"
+),
+
+aggregated as (
+    select
+        movie_id,
+        count(*) as total_ratings,
+        round(avg(rating)::numeric, 2) as avg_rating,
+        min(rating) as min_rating,
+        max(rating) as max_rating,
+        round(stddev(rating)::numeric, 2) as stddev_rating,
+        count(distinct user_id) as unique_users
+    from ratings
+    group by movie_id
+)
+
+select * from aggregated
+  );
+[0m20:19:36.295829 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m20:19:36.295932 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m20:19:36.310781 [debug] [Thread-1 (]: SQL status: CREATE VIEW in 0.015 seconds
+[0m20:19:36.312823 [debug] [Thread-1 (]: Using postgres connection "model.recomendador_movies.int_movie_genres"
+[0m20:19:36.312965 [debug] [Thread-2 (]: SQL status: CREATE VIEW in 0.017 seconds
+[0m20:19:36.313112 [debug] [Thread-1 (]: On model.recomendador_movies.int_movie_genres: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "node_id": "model.recomendador_movies.int_movie_genres"} */
+alter table "Recomendador"."public_intermediate"."int_movie_genres__dbt_tmp" rename to "int_movie_genres"
+[0m20:19:36.314009 [debug] [Thread-2 (]: Using postgres connection "model.recomendador_movies.int_movie_ratings_agg"
+[0m20:19:36.314170 [debug] [Thread-2 (]: On model.recomendador_movies.int_movie_ratings_agg: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "node_id": "model.recomendador_movies.int_movie_ratings_agg"} */
+alter table "Recomendador"."public_intermediate"."int_movie_ratings_agg__dbt_tmp" rename to "int_movie_ratings_agg"
+[0m20:19:36.314545 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.000 seconds
+[0m20:19:36.319175 [debug] [Thread-1 (]: On model.recomendador_movies.int_movie_genres: COMMIT
+[0m20:19:36.319312 [debug] [Thread-2 (]: SQL status: ALTER TABLE in 0.005 seconds
+[0m20:19:36.319431 [debug] [Thread-1 (]: Using postgres connection "model.recomendador_movies.int_movie_genres"
+[0m20:19:36.319894 [debug] [Thread-2 (]: On model.recomendador_movies.int_movie_ratings_agg: COMMIT
+[0m20:19:36.320013 [debug] [Thread-1 (]: On model.recomendador_movies.int_movie_genres: COMMIT
+[0m20:19:36.320122 [debug] [Thread-2 (]: Using postgres connection "model.recomendador_movies.int_movie_ratings_agg"
+[0m20:19:36.320256 [debug] [Thread-2 (]: On model.recomendador_movies.int_movie_ratings_agg: COMMIT
+[0m20:19:36.320604 [debug] [Thread-1 (]: SQL status: COMMIT in 0.000 seconds
+[0m20:19:36.322358 [debug] [Thread-1 (]: Applying DROP to: "Recomendador"."public_intermediate"."int_movie_genres__dbt_backup"
+[0m20:19:36.322481 [debug] [Thread-2 (]: SQL status: COMMIT in 0.002 seconds
+[0m20:19:36.323995 [debug] [Thread-1 (]: Using postgres connection "model.recomendador_movies.int_movie_genres"
+[0m20:19:36.324724 [debug] [Thread-2 (]: Applying DROP to: "Recomendador"."public_intermediate"."int_movie_ratings_agg__dbt_backup"
+[0m20:19:36.324848 [debug] [Thread-1 (]: On model.recomendador_movies.int_movie_genres: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "node_id": "model.recomendador_movies.int_movie_genres"} */
+drop view if exists "Recomendador"."public_intermediate"."int_movie_genres__dbt_backup" cascade
+[0m20:19:36.325097 [debug] [Thread-2 (]: Using postgres connection "model.recomendador_movies.int_movie_ratings_agg"
+[0m20:19:36.325240 [debug] [Thread-2 (]: On model.recomendador_movies.int_movie_ratings_agg: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "node_id": "model.recomendador_movies.int_movie_ratings_agg"} */
+drop view if exists "Recomendador"."public_intermediate"."int_movie_ratings_agg__dbt_backup" cascade
+[0m20:19:36.325402 [debug] [Thread-1 (]: SQL status: DROP VIEW in 0.000 seconds
+[0m20:19:36.325546 [debug] [Thread-2 (]: SQL status: DROP VIEW in 0.000 seconds
+[0m20:19:36.326368 [debug] [Thread-1 (]: On model.recomendador_movies.int_movie_genres: Close
+[0m20:19:36.326775 [debug] [Thread-2 (]: On model.recomendador_movies.int_movie_ratings_agg: Close
+[0m20:19:36.327674 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'd3e83cd5-93f8-46af-9a9b-8d8873a6bc4f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b0037d0>]}
+[0m20:19:36.327808 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'd3e83cd5-93f8-46af-9a9b-8d8873a6bc4f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b1a2990>]}
+[0m20:19:36.328063 [info ] [Thread-1 (]: 1 of 3 OK created sql view model public_intermediate.int_movie_genres .......... [[32mCREATE VIEW[0m in 0.05s]
+[0m20:19:36.328282 [info ] [Thread-2 (]: 2 of 3 OK created sql view model public_intermediate.int_movie_ratings_agg ..... [[32mCREATE VIEW[0m in 0.05s]
+[0m20:19:36.328479 [debug] [Thread-1 (]: Finished running node model.recomendador_movies.int_movie_genres
+[0m20:19:36.328635 [debug] [Thread-2 (]: Finished running node model.recomendador_movies.int_movie_ratings_agg
+[0m20:19:36.328897 [debug] [Thread-3 (]: Began running node model.recomendador_movies.int_user_preferences
+[0m20:19:36.329116 [info ] [Thread-3 (]: 3 of 3 START sql view model public_intermediate.int_user_preferences ........... [RUN]
+[0m20:19:36.329301 [debug] [Thread-3 (]: Acquiring new postgres connection 'model.recomendador_movies.int_user_preferences'
+[0m20:19:36.329414 [debug] [Thread-3 (]: Began compiling node model.recomendador_movies.int_user_preferences
+[0m20:19:36.330324 [debug] [Thread-3 (]: Writing injected SQL for node "model.recomendador_movies.int_user_preferences"
+[0m20:19:36.330583 [debug] [Thread-3 (]: Began executing node model.recomendador_movies.int_user_preferences
+[0m20:19:36.331647 [debug] [Thread-3 (]: Writing runtime sql for node "model.recomendador_movies.int_user_preferences"
+[0m20:19:36.331908 [debug] [Thread-3 (]: Using postgres connection "model.recomendador_movies.int_user_preferences"
+[0m20:19:36.332041 [debug] [Thread-3 (]: On model.recomendador_movies.int_user_preferences: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "node_id": "model.recomendador_movies.int_user_preferences"} */
+
+  create view "Recomendador"."public_intermediate"."int_user_preferences__dbt_tmp"
+    
+    
+  as (
+    with ratings as (
+    select * from "Recomendador"."public_staging"."stg_ratings"
+),
+
+genres as (
+    select * from "Recomendador"."public_intermediate"."int_movie_genres"
+),
+
+user_genre_ratings as (
+    select
+        r.user_id,
+        g.genre,
+        count(*) as movies_rated,
+        round(avg(r.rating)::numeric, 2) as avg_rating,
+        sum(case when r.rating >= 4.0 then 1 else 0 end) as high_rated_count
+    from ratings r
+    join genres g on r.movie_id = g.movie_id
+    group by r.user_id, g.genre
+)
+
+select * from user_genre_ratings
+  );
+[0m20:19:36.332169 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m20:19:36.343251 [debug] [Thread-3 (]: SQL status: CREATE VIEW in 0.011 seconds
+[0m20:19:36.344564 [debug] [Thread-3 (]: Using postgres connection "model.recomendador_movies.int_user_preferences"
+[0m20:19:36.344694 [debug] [Thread-3 (]: On model.recomendador_movies.int_user_preferences: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "node_id": "model.recomendador_movies.int_user_preferences"} */
+alter table "Recomendador"."public_intermediate"."int_user_preferences__dbt_tmp" rename to "int_user_preferences"
+[0m20:19:36.345427 [debug] [Thread-3 (]: SQL status: ALTER TABLE in 0.001 seconds
+[0m20:19:36.345877 [debug] [Thread-3 (]: On model.recomendador_movies.int_user_preferences: COMMIT
+[0m20:19:36.345993 [debug] [Thread-3 (]: Using postgres connection "model.recomendador_movies.int_user_preferences"
+[0m20:19:36.346097 [debug] [Thread-3 (]: On model.recomendador_movies.int_user_preferences: COMMIT
+[0m20:19:36.346740 [debug] [Thread-3 (]: SQL status: COMMIT in 0.001 seconds
+[0m20:19:36.347385 [debug] [Thread-3 (]: Applying DROP to: "Recomendador"."public_intermediate"."int_user_preferences__dbt_backup"
+[0m20:19:36.347618 [debug] [Thread-3 (]: Using postgres connection "model.recomendador_movies.int_user_preferences"
+[0m20:19:36.347729 [debug] [Thread-3 (]: On model.recomendador_movies.int_user_preferences: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "node_id": "model.recomendador_movies.int_user_preferences"} */
+drop view if exists "Recomendador"."public_intermediate"."int_user_preferences__dbt_backup" cascade
+[0m20:19:36.347940 [debug] [Thread-3 (]: SQL status: DROP VIEW in 0.000 seconds
+[0m20:19:36.348318 [debug] [Thread-3 (]: On model.recomendador_movies.int_user_preferences: Close
+[0m20:19:36.348513 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'd3e83cd5-93f8-46af-9a9b-8d8873a6bc4f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b6c3430>]}
+[0m20:19:36.348723 [info ] [Thread-3 (]: 3 of 3 OK created sql view model public_intermediate.int_user_preferences ...... [[32mCREATE VIEW[0m in 0.02s]
+[0m20:19:36.348918 [debug] [Thread-3 (]: Finished running node model.recomendador_movies.int_user_preferences
+[0m20:19:36.349462 [debug] [MainThread]: On master: COMMIT
+[0m20:19:36.349566 [debug] [MainThread]: Using postgres connection "master"
+[0m20:19:36.349653 [debug] [MainThread]: On master: COMMIT
+[0m20:19:36.349737 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m20:19:36.356195 [debug] [MainThread]: SQL status: COMMIT in 0.006 seconds
+[0m20:19:36.356358 [debug] [MainThread]: On master: Close
+[0m20:19:36.356507 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m20:19:36.356602 [debug] [MainThread]: Connection 'model.recomendador_movies.int_movie_genres' was properly closed.
+[0m20:19:36.356687 [debug] [MainThread]: Connection 'model.recomendador_movies.int_movie_ratings_agg' was properly closed.
+[0m20:19:36.356767 [debug] [MainThread]: Connection 'model.recomendador_movies.int_user_preferences' was properly closed.
+[0m20:19:36.356886 [info ] [MainThread]: 
+[0m20:19:36.357011 [info ] [MainThread]: Finished running 3 view models in 0 hours 0 minutes and 0.16 seconds (0.16s).
+[0m20:19:36.357315 [debug] [MainThread]: Command end result
+[0m20:19:36.366447 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/manuelcabreramoreno/Desktop/Recomendation_system/target/manifest.json
+[0m20:19:36.367178 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/manuelcabreramoreno/Desktop/Recomendation_system/target/semantic_manifest.json
+[0m20:19:36.369320 [debug] [MainThread]: Wrote artifact RunExecutionResult to /Users/manuelcabreramoreno/Desktop/Recomendation_system/target/run_results.json
+[0m20:19:36.369434 [info ] [MainThread]: 
+[0m20:19:36.369603 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m20:19:36.369782 [info ] [MainThread]: 
+[0m20:19:36.369940 [info ] [MainThread]: Done. PASS=3 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=3
+[0m20:19:36.370699 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 0.49883288, "process_in_blocks": "0", "process_kernel_time": 0.124057, "process_mem_max_rss": "137232384", "process_out_blocks": "0", "process_user_time": 0.798627}
+[0m20:19:36.370866 [debug] [MainThread]: Command `dbt run` succeeded at 20:19:36.370834 after 0.50 seconds
+[0m20:19:36.370999 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b328a50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108581450>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a1342f0>]}
+[0m20:19:36.371132 [debug] [MainThread]: Flushing usage events
+[0m20:19:37.368364 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m20:28:37.258613 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1075b4830>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x118a8bc50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x118a8bb10>]}
+
+
+============================== 20:28:37.261070 | 92f4b293-ffd1-4f6c-b90b-5cfc6bf21f95 ==============================
+[0m20:28:37.261070 [info ] [MainThread]: Running with dbt=1.11.2
+[0m20:28:37.261337 [debug] [MainThread]: running dbt with arguments {'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'debug': 'False', 'fail_fast': 'False', 'send_anonymous_usage_stats': 'True', 'target_path': 'None', 'quiet': 'False', 'invocation_command': 'dbt run --select marts', 'use_colors': 'True', 'empty': 'False', 'partial_parse': 'True', 'indirect_selection': 'eager', 'static_parser': 'True', 'version_check': 'True', 'write_json': 'True', 'introspect': 'True', 'cache_selected_only': 'False', 'log_path': '/Users/manuelcabreramoreno/Desktop/Recomendation_system/logs', 'log_format': 'default', 'profiles_dir': '/Users/manuelcabreramoreno/.dbt', 'no_print': 'None', 'printer_width': '80', 'use_experimental_parser': 'False', 'log_cache_events': 'False', 'warn_error': 'None'}
+[0m20:28:37.331980 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '92f4b293-ffd1-4f6c-b90b-5cfc6bf21f95', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1078dcfc0>]}
+[0m20:28:37.350639 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '92f4b293-ffd1-4f6c-b90b-5cfc6bf21f95', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x118b55370>]}
+[0m20:28:37.351029 [info ] [MainThread]: Registered adapter: postgres=1.10.0
+[0m20:28:37.384396 [debug] [MainThread]: checksum: 3d40d8bbe1bef07db1c24822f2dbfff8bc07f2a48ed4fe2658a40653aec0b54b, vars: {}, profile: , target: , version: 1.11.2
+[0m20:28:37.436660 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 3 files added, 0 files changed.
+[0m20:28:37.436910 [debug] [MainThread]: Partial parsing: added file: recomendador_movies://models/marts/mart_movies_enriched.sql
+[0m20:28:37.437031 [debug] [MainThread]: Partial parsing: added file: recomendador_movies://models/marts/mart_top_movies.sql
+[0m20:28:37.437133 [debug] [MainThread]: Partial parsing: added file: recomendador_movies://models/marts/mart_user_movie_matrix.sql
+[0m20:28:37.524996 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '92f4b293-ffd1-4f6c-b90b-5cfc6bf21f95', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1193fda50>]}
+[0m20:28:37.553759 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/manuelcabreramoreno/Desktop/Recomendation_system/target/manifest.json
+[0m20:28:37.554768 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/manuelcabreramoreno/Desktop/Recomendation_system/target/semantic_manifest.json
+[0m20:28:37.585506 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '92f4b293-ffd1-4f6c-b90b-5cfc6bf21f95', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11918b4d0>]}
+[0m20:28:37.585747 [info ] [MainThread]: Found 10 models, 8 data tests, 4 sources, 463 macros
+[0m20:28:37.585899 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '92f4b293-ffd1-4f6c-b90b-5cfc6bf21f95', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1194d58d0>]}
+[0m20:28:37.586612 [info ] [MainThread]: 
+[0m20:28:37.586760 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m20:28:37.586876 [info ] [MainThread]: 
+[0m20:28:37.587063 [debug] [MainThread]: Acquiring new postgres connection 'master'
+[0m20:28:37.588408 [debug] [ThreadPool]: Acquiring new postgres connection 'list_Recomendador'
+[0m20:28:37.609858 [debug] [ThreadPool]: Using postgres connection "list_Recomendador"
+[0m20:28:37.610046 [debug] [ThreadPool]: On list_Recomendador: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "connection_name": "list_Recomendador"} */
+
+    select distinct nspname from pg_namespace
+  
+[0m20:28:37.610153 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m20:28:37.632190 [debug] [ThreadPool]: SQL status: SELECT 7 in 0.022 seconds
+[0m20:28:37.632678 [debug] [ThreadPool]: On list_Recomendador: Close
+[0m20:28:37.632944 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_Recomendador, now create_Recomendador_public_marts)
+[0m20:28:37.633112 [debug] [ThreadPool]: Creating schema "database: "Recomendador"
+schema: "public_marts"
+"
+[0m20:28:37.634841 [debug] [ThreadPool]: Using postgres connection "create_Recomendador_public_marts"
+[0m20:28:37.634955 [debug] [ThreadPool]: On create_Recomendador_public_marts: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "connection_name": "create_Recomendador_public_marts"} */
+create schema if not exists "public_marts"
+[0m20:28:37.635047 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m20:28:37.642777 [debug] [ThreadPool]: SQL status: CREATE SCHEMA in 0.008 seconds
+[0m20:28:37.643153 [debug] [ThreadPool]: On create_Recomendador_public_marts: COMMIT
+[0m20:28:37.643269 [debug] [ThreadPool]: Using postgres connection "create_Recomendador_public_marts"
+[0m20:28:37.643362 [debug] [ThreadPool]: On create_Recomendador_public_marts: COMMIT
+[0m20:28:37.643819 [debug] [ThreadPool]: SQL status: COMMIT in 0.000 seconds
+[0m20:28:37.643919 [debug] [ThreadPool]: On create_Recomendador_public_marts: Close
+[0m20:28:37.644466 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly create_Recomendador_public_marts, now list_Recomendador_public_marts)
+[0m20:28:37.646477 [debug] [ThreadPool]: Using postgres connection "list_Recomendador_public_marts"
+[0m20:28:37.646630 [debug] [ThreadPool]: Acquiring new postgres connection 'list_Recomendador_public_intermediate'
+[0m20:28:37.646753 [debug] [ThreadPool]: On list_Recomendador_public_marts: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "connection_name": "list_Recomendador_public_marts"} */
+select
+      'Recomendador' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'public_marts'
+    union all
+    select
+      'Recomendador' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'public_marts'
+    union all
+    select
+      'Recomendador' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'public_marts'
+  
+[0m20:28:37.646932 [debug] [ThreadPool]: Acquiring new postgres connection 'list_Recomendador_public_staging'
+[0m20:28:37.647445 [debug] [ThreadPool]: Using postgres connection "list_Recomendador_public_intermediate"
+[0m20:28:37.647559 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m20:28:37.648027 [debug] [ThreadPool]: Using postgres connection "list_Recomendador_public_staging"
+[0m20:28:37.648135 [debug] [ThreadPool]: On list_Recomendador_public_intermediate: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "connection_name": "list_Recomendador_public_intermediate"} */
+select
+      'Recomendador' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'public_intermediate'
+    union all
+    select
+      'Recomendador' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'public_intermediate'
+    union all
+    select
+      'Recomendador' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'public_intermediate'
+  
+[0m20:28:37.648304 [debug] [ThreadPool]: On list_Recomendador_public_staging: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "connection_name": "list_Recomendador_public_staging"} */
+select
+      'Recomendador' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'public_staging'
+    union all
+    select
+      'Recomendador' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'public_staging'
+    union all
+    select
+      'Recomendador' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'public_staging'
+  
+[0m20:28:37.648413 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m20:28:37.648506 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m20:28:37.660253 [debug] [ThreadPool]: SQL status: SELECT 0 in 0.013 seconds
+[0m20:28:37.660777 [debug] [ThreadPool]: On list_Recomendador_public_marts: ROLLBACK
+[0m20:28:37.660916 [debug] [ThreadPool]: SQL status: SELECT 3 in 0.012 seconds
+[0m20:28:37.661046 [debug] [ThreadPool]: SQL status: SELECT 4 in 0.013 seconds
+[0m20:28:37.661166 [debug] [ThreadPool]: On list_Recomendador_public_marts: Close
+[0m20:28:37.661598 [debug] [ThreadPool]: On list_Recomendador_public_intermediate: ROLLBACK
+[0m20:28:37.661976 [debug] [ThreadPool]: On list_Recomendador_public_staging: ROLLBACK
+[0m20:28:37.662263 [debug] [ThreadPool]: On list_Recomendador_public_intermediate: Close
+[0m20:28:37.662366 [debug] [ThreadPool]: On list_Recomendador_public_staging: Close
+[0m20:28:37.664307 [debug] [MainThread]: Using postgres connection "master"
+[0m20:28:37.664452 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "connection_name": "master"} */
+select distinct
+        dependent_namespace.nspname as dependent_schema,
+        dependent_class.relname as dependent_name,
+        referenced_namespace.nspname as referenced_schema,
+        referenced_class.relname as referenced_name
+
+    -- Query for views: views are entries in pg_class with an entry in pg_rewrite, but we avoid
+    -- a seq scan on pg_rewrite by leveraging the fact there is an "internal" row in pg_depend for
+    -- the view...
+    from pg_class as dependent_class
+    join pg_namespace as dependent_namespace on dependent_namespace.oid = dependent_class.relnamespace
+    join pg_depend as dependent_depend on dependent_depend.refobjid = dependent_class.oid
+        and dependent_depend.classid = 'pg_rewrite'::regclass
+        and dependent_depend.refclassid = 'pg_class'::regclass
+        and dependent_depend.deptype = 'i'
+
+    -- ... and via pg_depend (that has a row per column, hence the need for "distinct" above, and
+    -- making sure to exclude the internal row to avoid a view appearing to depend on itself)...
+    join pg_depend as joining_depend on joining_depend.objid = dependent_depend.objid
+        and joining_depend.classid = 'pg_rewrite'::regclass
+        and joining_depend.refclassid = 'pg_class'::regclass
+        and joining_depend.refobjid != dependent_depend.refobjid
+
+    -- ... we can find the tables they query from in pg_class, but excluding system tables. Note we
+    -- don't need need to exclude _dependent_ system tables, because they only query from other
+    -- system tables, and so are automatically excluded by excluding _referenced_ system tables
+    join pg_class as referenced_class on referenced_class.oid = joining_depend.refobjid
+    join pg_namespace as referenced_namespace on referenced_namespace.oid = referenced_class.relnamespace
+        and referenced_namespace.nspname != 'information_schema'
+        and referenced_namespace.nspname not like 'pg\_%'
+
+    order by
+        dependent_schema, dependent_name, referenced_schema, referenced_name;
+[0m20:28:37.664572 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m20:28:37.676103 [debug] [MainThread]: SQL status: SELECT 8 in 0.012 seconds
+[0m20:28:37.676741 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '92f4b293-ffd1-4f6c-b90b-5cfc6bf21f95', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11a66e4e0>]}
+[0m20:28:37.676902 [debug] [MainThread]: On master: ROLLBACK
+[0m20:28:37.677125 [debug] [MainThread]: On master: COMMIT
+[0m20:28:37.677225 [debug] [MainThread]: Using postgres connection "master"
+[0m20:28:37.677317 [debug] [MainThread]: On master: COMMIT
+[0m20:28:37.677562 [debug] [MainThread]: SQL status: COMMIT in 0.000 seconds
+[0m20:28:37.677665 [debug] [MainThread]: On master: Close
+[0m20:28:37.678743 [debug] [Thread-1 (]: Began running node model.recomendador_movies.mart_movies_enriched
+[0m20:28:37.678871 [debug] [Thread-2 (]: Began running node model.recomendador_movies.mart_user_movie_matrix
+[0m20:28:37.679046 [info ] [Thread-1 (]: 1 of 3 START sql table model public_marts.mart_movies_enriched ................. [RUN]
+[0m20:28:37.679255 [info ] [Thread-2 (]: 2 of 3 START sql table model public_marts.mart_user_movie_matrix ............... [RUN]
+[0m20:28:37.679418 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_Recomendador_public_marts, now model.recomendador_movies.mart_movies_enriched)
+[0m20:28:37.679540 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly list_Recomendador_public_intermediate, now model.recomendador_movies.mart_user_movie_matrix)
+[0m20:28:37.679660 [debug] [Thread-1 (]: Began compiling node model.recomendador_movies.mart_movies_enriched
+[0m20:28:37.679767 [debug] [Thread-2 (]: Began compiling node model.recomendador_movies.mart_user_movie_matrix
+[0m20:28:37.682195 [debug] [Thread-1 (]: Writing injected SQL for node "model.recomendador_movies.mart_movies_enriched"
+[0m20:28:37.683196 [debug] [Thread-2 (]: Writing injected SQL for node "model.recomendador_movies.mart_user_movie_matrix"
+[0m20:28:37.683551 [debug] [Thread-2 (]: Began executing node model.recomendador_movies.mart_user_movie_matrix
+[0m20:28:37.690223 [debug] [Thread-1 (]: Began executing node model.recomendador_movies.mart_movies_enriched
+[0m20:28:37.698892 [debug] [Thread-1 (]: Writing runtime sql for node "model.recomendador_movies.mart_movies_enriched"
+[0m20:28:37.699091 [debug] [Thread-2 (]: Writing runtime sql for node "model.recomendador_movies.mart_user_movie_matrix"
+[0m20:28:37.699512 [debug] [Thread-2 (]: Using postgres connection "model.recomendador_movies.mart_user_movie_matrix"
+[0m20:28:37.699661 [debug] [Thread-1 (]: Using postgres connection "model.recomendador_movies.mart_movies_enriched"
+[0m20:28:37.699804 [debug] [Thread-2 (]: On model.recomendador_movies.mart_user_movie_matrix: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "node_id": "model.recomendador_movies.mart_user_movie_matrix"} */
+
+  
+    
+
+  create  table "Recomendador"."public_marts"."mart_user_movie_matrix__dbt_tmp"
+  
+  
+    as
+  
+  (
+    with ratings as (
+    select * from "Recomendador"."public_staging"."stg_ratings"
+),
+
+movies as (
+    select * from "Recomendador"."public_staging"."stg_movies"
+),
+
+matrix as (
+    select
+        r.user_id,
+        r.movie_id,
+        m.title,
+        m.genres,
+        r.rating,
+        r.rating_timestamp
+    from ratings r
+    join movies m on r.movie_id = m.movie_id
+)
+
+select * from matrix
+  );
+  
+[0m20:28:37.699950 [debug] [Thread-1 (]: On model.recomendador_movies.mart_movies_enriched: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "node_id": "model.recomendador_movies.mart_movies_enriched"} */
+
+  
+    
+
+  create  table "Recomendador"."public_marts"."mart_movies_enriched__dbt_tmp"
+  
+  
+    as
+  
+  (
+    with movies as (
+    select * from "Recomendador"."public_staging"."stg_movies"
+),
+
+ratings_agg as (
+    select * from "Recomendador"."public_intermediate"."int_movie_ratings_agg"
+),
+
+links as (
+    select * from "Recomendador"."public_staging"."stg_links"
+),
+
+final as (
+    select
+        m.movie_id,
+        m.title,
+        m.genres,
+        
+        -- Links externos
+        l.imdb_id,
+        l.tmdb_id,
+        
+        -- Métricas de ratings
+        coalesce(r.total_ratings, 0) as total_ratings,
+        r.avg_rating,
+        r.min_rating,
+        r.max_rating,
+        r.stddev_rating,
+        r.unique_users,
+        
+        -- Clasificación de popularidad
+        case
+            when r.total_ratings >= 1000 then 'Muy Popular'
+            when r.total_ratings >= 100 then 'Popular'
+            when r.total_ratings >= 10 then 'Moderado'
+            else 'Poco conocida'
+        end as popularity_level,
+        
+        -- Clasificación de calidad
+        case
+            when r.avg_rating >= 4.0 then 'Excelente'
+            when r.avg_rating >= 3.5 then 'Muy Buena'
+            when r.avg_rating >= 3.0 then 'Buena'
+            when r.avg_rating >= 2.5 then 'Regular'
+            else 'Baja'
+        end as quality_level
+        
+    from movies m
+    left join ratings_agg r on m.movie_id = r.movie_id
+    left join links l on m.movie_id = l.movie_id
+)
+
+select * from final
+  );
+  
+[0m20:28:37.700080 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m20:28:37.700181 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m20:28:48.891246 [debug] [Thread-1 (]: SQL status: SELECT 87585 in 11.190 seconds
+[0m20:28:48.908539 [debug] [Thread-1 (]: Using postgres connection "model.recomendador_movies.mart_movies_enriched"
+[0m20:28:48.908984 [debug] [Thread-1 (]: On model.recomendador_movies.mart_movies_enriched: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "node_id": "model.recomendador_movies.mart_movies_enriched"} */
+alter table "Recomendador"."public_marts"."mart_movies_enriched__dbt_tmp" rename to "mart_movies_enriched"
+[0m20:28:48.957769 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.048 seconds
+[0m20:28:48.977656 [debug] [Thread-1 (]: On model.recomendador_movies.mart_movies_enriched: COMMIT
+[0m20:28:48.978136 [debug] [Thread-1 (]: Using postgres connection "model.recomendador_movies.mart_movies_enriched"
+[0m20:28:48.978466 [debug] [Thread-1 (]: On model.recomendador_movies.mart_movies_enriched: COMMIT
+[0m20:28:48.988747 [debug] [Thread-1 (]: SQL status: COMMIT in 0.010 seconds
+[0m20:28:48.999760 [debug] [Thread-1 (]: Applying DROP to: "Recomendador"."public_marts"."mart_movies_enriched__dbt_backup"
+[0m20:28:49.008091 [debug] [Thread-1 (]: Using postgres connection "model.recomendador_movies.mart_movies_enriched"
+[0m20:28:49.036430 [debug] [Thread-1 (]: On model.recomendador_movies.mart_movies_enriched: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "node_id": "model.recomendador_movies.mart_movies_enriched"} */
+drop table if exists "Recomendador"."public_marts"."mart_movies_enriched__dbt_backup" cascade
+[0m20:28:49.037359 [debug] [Thread-1 (]: SQL status: DROP TABLE in 0.000 seconds
+[0m20:28:49.041301 [debug] [Thread-1 (]: On model.recomendador_movies.mart_movies_enriched: Close
+[0m20:28:49.045646 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '92f4b293-ffd1-4f6c-b90b-5cfc6bf21f95', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1195c7890>]}
+[0m20:28:49.046533 [info ] [Thread-1 (]: 1 of 3 OK created sql table model public_marts.mart_movies_enriched ............ [[32mSELECT 87585[0m in 11.36s]
+[0m20:28:49.047152 [debug] [Thread-1 (]: Finished running node model.recomendador_movies.mart_movies_enriched
+[0m20:28:49.047888 [debug] [Thread-3 (]: Began running node model.recomendador_movies.mart_top_movies
+[0m20:28:49.048373 [info ] [Thread-3 (]: 3 of 3 START sql table model public_marts.mart_top_movies ...................... [RUN]
+[0m20:28:49.048843 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly list_Recomendador_public_staging, now model.recomendador_movies.mart_top_movies)
+[0m20:28:49.049219 [debug] [Thread-3 (]: Began compiling node model.recomendador_movies.mart_top_movies
+[0m20:28:49.052487 [debug] [Thread-3 (]: Writing injected SQL for node "model.recomendador_movies.mart_top_movies"
+[0m20:28:49.053851 [debug] [Thread-3 (]: Began executing node model.recomendador_movies.mart_top_movies
+[0m20:28:49.057621 [debug] [Thread-3 (]: Writing runtime sql for node "model.recomendador_movies.mart_top_movies"
+[0m20:28:49.058604 [debug] [Thread-3 (]: Using postgres connection "model.recomendador_movies.mart_top_movies"
+[0m20:28:49.059025 [debug] [Thread-3 (]: On model.recomendador_movies.mart_top_movies: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "node_id": "model.recomendador_movies.mart_top_movies"} */
+
+  
+    
+
+  create  table "Recomendador"."public_marts"."mart_top_movies__dbt_tmp"
+  
+  
+    as
+  
+  (
+    with movies_enriched as (
+    select * from "Recomendador"."public_marts"."mart_movies_enriched"
+),
+
+ranked as (
+    select
+        movie_id,
+        title,
+        genres,
+        total_ratings,
+        avg_rating,
+        popularity_level,
+        quality_level,
+        
+        -- Score ponderado (rating * log(num_ratings))
+        round((avg_rating * log(greatest(total_ratings, 1)))::numeric, 2) as weighted_score,
+        
+        -- Rankings
+        row_number() over (order by avg_rating desc, total_ratings desc) as rank_by_rating,
+        row_number() over (order by total_ratings desc) as rank_by_popularity,
+        row_number() over (order by (avg_rating * log(greatest(total_ratings, 1))) desc) as rank_by_weighted
+        
+    from movies_enriched
+    where total_ratings >= 10  -- Filtrar películas con pocos ratings
+)
+
+select * from ranked
+  );
+  
+[0m20:28:49.059364 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m20:28:49.506325 [debug] [Thread-3 (]: SQL status: SELECT 31961 in 0.447 seconds
+[0m20:28:49.512418 [debug] [Thread-3 (]: Using postgres connection "model.recomendador_movies.mart_top_movies"
+[0m20:28:49.512956 [debug] [Thread-3 (]: On model.recomendador_movies.mart_top_movies: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "node_id": "model.recomendador_movies.mart_top_movies"} */
+alter table "Recomendador"."public_marts"."mart_top_movies__dbt_tmp" rename to "mart_top_movies"
+[0m20:28:49.515082 [debug] [Thread-3 (]: SQL status: ALTER TABLE in 0.002 seconds
+[0m20:28:49.516723 [debug] [Thread-3 (]: On model.recomendador_movies.mart_top_movies: COMMIT
+[0m20:28:49.517104 [debug] [Thread-3 (]: Using postgres connection "model.recomendador_movies.mart_top_movies"
+[0m20:28:49.517433 [debug] [Thread-3 (]: On model.recomendador_movies.mart_top_movies: COMMIT
+[0m20:28:49.521207 [debug] [Thread-3 (]: SQL status: COMMIT in 0.003 seconds
+[0m20:28:49.523401 [debug] [Thread-3 (]: Applying DROP to: "Recomendador"."public_marts"."mart_top_movies__dbt_backup"
+[0m20:28:49.524159 [debug] [Thread-3 (]: Using postgres connection "model.recomendador_movies.mart_top_movies"
+[0m20:28:49.524508 [debug] [Thread-3 (]: On model.recomendador_movies.mart_top_movies: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "node_id": "model.recomendador_movies.mart_top_movies"} */
+drop table if exists "Recomendador"."public_marts"."mart_top_movies__dbt_backup" cascade
+[0m20:28:49.524994 [debug] [Thread-3 (]: SQL status: DROP TABLE in 0.000 seconds
+[0m20:28:49.526207 [debug] [Thread-3 (]: On model.recomendador_movies.mart_top_movies: Close
+[0m20:28:49.526765 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '92f4b293-ffd1-4f6c-b90b-5cfc6bf21f95', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11948b6a0>]}
+[0m20:28:49.527397 [info ] [Thread-3 (]: 3 of 3 OK created sql table model public_marts.mart_top_movies ................. [[32mSELECT 31961[0m in 0.48s]
+[0m20:28:49.527940 [debug] [Thread-3 (]: Finished running node model.recomendador_movies.mart_top_movies
+[0m20:30:22.869015 [debug] [Thread-2 (]: SQL status: SELECT 32000204 in 105.168 seconds
+[0m20:30:22.873396 [debug] [Thread-2 (]: Using postgres connection "model.recomendador_movies.mart_user_movie_matrix"
+[0m20:30:22.873838 [debug] [Thread-2 (]: On model.recomendador_movies.mart_user_movie_matrix: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "node_id": "model.recomendador_movies.mart_user_movie_matrix"} */
+alter table "Recomendador"."public_marts"."mart_user_movie_matrix__dbt_tmp" rename to "mart_user_movie_matrix"
+[0m20:30:22.875358 [debug] [Thread-2 (]: SQL status: ALTER TABLE in 0.001 seconds
+[0m20:30:22.876965 [debug] [Thread-2 (]: On model.recomendador_movies.mart_user_movie_matrix: COMMIT
+[0m20:30:22.877309 [debug] [Thread-2 (]: Using postgres connection "model.recomendador_movies.mart_user_movie_matrix"
+[0m20:30:22.877570 [debug] [Thread-2 (]: On model.recomendador_movies.mart_user_movie_matrix: COMMIT
+[0m20:30:22.881395 [debug] [Thread-2 (]: SQL status: COMMIT in 0.004 seconds
+[0m20:30:22.884654 [debug] [Thread-2 (]: Applying DROP to: "Recomendador"."public_marts"."mart_user_movie_matrix__dbt_backup"
+[0m20:30:22.885484 [debug] [Thread-2 (]: Using postgres connection "model.recomendador_movies.mart_user_movie_matrix"
+[0m20:30:22.885791 [debug] [Thread-2 (]: On model.recomendador_movies.mart_user_movie_matrix: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "recomendador", "target_name": "dev", "node_id": "model.recomendador_movies.mart_user_movie_matrix"} */
+drop table if exists "Recomendador"."public_marts"."mart_user_movie_matrix__dbt_backup" cascade
+[0m20:30:22.886303 [debug] [Thread-2 (]: SQL status: DROP TABLE in 0.000 seconds
+[0m20:30:22.887547 [debug] [Thread-2 (]: On model.recomendador_movies.mart_user_movie_matrix: Close
+[0m20:30:22.888338 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '92f4b293-ffd1-4f6c-b90b-5cfc6bf21f95', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11a4e5bd0>]}
+[0m20:30:22.888861 [info ] [Thread-2 (]: 2 of 3 OK created sql table model public_marts.mart_user_movie_matrix .......... [[32mSELECT 32000204[0m in 105.21s]
+[0m20:30:22.889283 [debug] [Thread-2 (]: Finished running node model.recomendador_movies.mart_user_movie_matrix
+[0m20:30:22.890979 [debug] [MainThread]: On master: COMMIT
+[0m20:30:22.891407 [debug] [MainThread]: Using postgres connection "master"
+[0m20:30:22.891703 [debug] [MainThread]: On master: COMMIT
+[0m20:30:22.891985 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m20:30:22.901681 [debug] [MainThread]: SQL status: COMMIT in 0.010 seconds
+[0m20:30:22.901940 [debug] [MainThread]: On master: Close
+[0m20:30:22.902188 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m20:30:22.902302 [debug] [MainThread]: Connection 'model.recomendador_movies.mart_movies_enriched' was properly closed.
+[0m20:30:22.902403 [debug] [MainThread]: Connection 'model.recomendador_movies.mart_user_movie_matrix' was properly closed.
+[0m20:30:22.902496 [debug] [MainThread]: Connection 'model.recomendador_movies.mart_top_movies' was properly closed.
+[0m20:30:22.902695 [info ] [MainThread]: 
+[0m20:30:22.903054 [info ] [MainThread]: Finished running 3 table models in 0 hours 1 minutes and 45.32 seconds (105.32s).
+[0m20:30:22.904291 [debug] [MainThread]: Command end result
+[0m20:30:22.924316 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/manuelcabreramoreno/Desktop/Recomendation_system/target/manifest.json
+[0m20:30:22.926785 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/manuelcabreramoreno/Desktop/Recomendation_system/target/semantic_manifest.json
+[0m20:30:22.930975 [debug] [MainThread]: Wrote artifact RunExecutionResult to /Users/manuelcabreramoreno/Desktop/Recomendation_system/target/run_results.json
+[0m20:30:22.931193 [info ] [MainThread]: 
+[0m20:30:22.931434 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m20:30:22.931596 [info ] [MainThread]: 
+[0m20:30:22.931790 [info ] [MainThread]: Done. PASS=3 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=3
+[0m20:30:22.934777 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 105.704414, "process_in_blocks": "0", "process_kernel_time": 0.160783, "process_mem_max_rss": "137330688", "process_out_blocks": "0", "process_user_time": 0.89965}
+[0m20:30:22.935068 [debug] [MainThread]: Command `dbt run` succeeded at 20:30:22.935024 after 105.70 seconds
+[0m20:30:22.935314 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11a4f4650>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107880a50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x118b342f0>]}
+[0m20:30:22.935502 [debug] [MainThread]: Flushing usage events
+[0m20:30:23.545903 [debug] [MainThread]: An error was encountered while trying to flush usage events
